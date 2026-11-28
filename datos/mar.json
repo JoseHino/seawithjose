@@ -1,8 +1,8 @@
 {
- "generado": "2026-11-28T14:15:52Z",
+ "generado": "2026-11-28T22:49:16Z",
  "elaborado": {
   "playa": "2026-11-28T08:51:21",
-  "horas": "2026-11-28T13:45:10"
+  "horas": "2026-11-28T20:59:08"
  },
  "fuente": "Información elaborada por la Agencia Estatal de Meteorología (AEMET)",
  "dias": [
@@ -27,13 +27,23 @@
     {
      "de": 8,
      "a": 14,
-     "viento": 12,
-     "racha": 31,
-     "dir": "E",
+     "fondo": false,
+     "fuerza": null,
+     "aviso": false,
+     "mar": 2,
+     "agua": 19,
+     "notas": null
+    },
+    {
+     "de": 14,
+     "a": 20,
+     "viento": 5,
+     "racha": null,
+     "dir": "N",
      "lluvia": null,
-     "tormenta": null,
+     "tormenta": 0,
      "niebla": 0,
-     "cielo": "nubes_altas",
+     "cielo": null,
      "fondo": false,
      "fuerza": null,
      "aviso": false,
@@ -41,38 +51,8 @@
      "agua": 19,
      "notas": {
       "navegar": {
-       "n": 6,
-       "m": "marejada"
-      },
-      "bucear": {
-       "n": 5,
-       "m": "marejada"
-      },
-      "pescar": {
-       "n": 5,
-       "m": "marejada"
-      }
-     }
-    },
-    {
-     "de": 14,
-     "a": 20,
-     "viento": 12,
-     "racha": 31,
-     "dir": "SE",
-     "lluvia": null,
-     "tormenta": null,
-     "niebla": 0,
-     "cielo": "nubes_altas",
-     "fondo": false,
-     "fuerza": 4,
-     "aviso": false,
-     "mar": 2,
-     "agua": 19,
-     "notas": {
-      "navegar": {
-       "n": 6,
-       "m": "marejada"
+       "n": 4,
+       "m": "poco_viento"
       },
       "bucear": {
        "n": 5,
@@ -108,14 +88,14 @@
      "de": 8,
      "a": 14,
      "viento": 6,
-     "racha": 15,
+     "racha": 14,
      "dir": "N",
      "lluvia": null,
      "tormenta": null,
      "niebla": 0,
      "cielo": "nubes_altas",
      "fondo": false,
-     "fuerza": 4,
+     "fuerza": 3,
      "aviso": false,
      "mar": 1,
      "agua": 19,
@@ -145,7 +125,7 @@
      "niebla": 0,
      "cielo": "nubes_altas",
      "fondo": false,
-     "fuerza": null,
+     "fuerza": 3,
      "aviso": false,
      "mar": 1,
      "agua": 19,
@@ -187,13 +167,13 @@
     {
      "de": 8,
      "a": 14,
-     "viento": 10,
-     "racha": null,
-     "dir": "N",
-     "lluvia": 0,
-     "tormenta": 0,
+     "viento": 12,
+     "racha": 22,
+     "dir": "NE",
+     "lluvia": null,
+     "tormenta": null,
      "niebla": 0,
-     "cielo": "poco_nuboso",
+     "cielo": "despejado",
      "fondo": false,
      "fuerza": null,
      "aviso": false,
@@ -217,11 +197,11 @@
     {
      "de": 14,
      "a": 20,
-     "viento": 10,
-     "racha": null,
-     "dir": "E",
-     "lluvia": 0,
-     "tormenta": 0,
+     "viento": 8,
+     "racha": 18,
+     "dir": "SE",
+     "lluvia": null,
+     "tormenta": null,
      "niebla": 0,
      "cielo": "despejado",
      "fondo": false,
@@ -231,8 +211,8 @@
      "agua": 20,
      "notas": {
       "navegar": {
-       "n": 6,
-       "m": "marejada"
+       "n": 4,
+       "m": "poco_viento"
       },
       "bucear": {
        "n": 5,
@@ -249,13 +229,13 @@
  ],
  "costera": {
   "zona": "Aguas costeras de Málaga",
-  "texto": "NE y E 2 a 3, temporalmente 4 en el este al principio, y localmente variable 1 a 2 en el oeste por la mañana. Marejadilla o localmente rizada.",
-  "elaborado": "2026-11-28T12:00:00",
-  "inicio": "2026-11-28T12:00:00",
-  "fin": "2026-11-29T12:00:00",
+  "texto": "Componente N 2 a 3 rolando a E por la tarde. Marejadilla o localmente rizada.",
+  "elaborado": "2026-11-28T20:00:00",
+  "inicio": "2026-11-28T20:00:00",
+  "fin": "2026-11-29T20:00:00",
   "fuerza": [
-   1,
-   4
+   2,
+   3
   ],
   "mar": [
    0,
