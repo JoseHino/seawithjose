@@ -1,91 +1,11 @@
 {
- "generado": "2026-11-29T14:18:53Z",
+ "generado": "2026-11-29T23:10:02Z",
  "elaborado": {
   "playa": "2026-11-29T08:51:22",
-  "horas": "2026-11-29T13:01:10"
+  "horas": "2026-11-29T20:57:08"
  },
  "fuente": "Información elaborada por la Agencia Estatal de Meteorología (AEMET)",
  "dias": [
-  {
-   "fecha": "2026-11-29",
-   "cielo": [
-    "muy nuboso",
-    "muy nuboso"
-   ],
-   "viento": [
-    "flojo",
-    "flojo"
-   ],
-   "oleaje": [
-    "débil",
-    "débil"
-   ],
-   "agua": 19,
-   "maxima": 19,
-   "uv": 2,
-   "tramos": [
-    {
-     "de": 8,
-     "a": 14,
-     "viento": 7,
-     "racha": 13,
-     "dir": "N",
-     "lluvia": null,
-     "tormenta": null,
-     "niebla": 0,
-     "cielo": "nubes_altas",
-     "fondo": false,
-     "fuerza": null,
-     "aviso": false,
-     "mar": 1,
-     "agua": 19,
-     "notas": {
-      "navegar": {
-       "n": 6,
-       "m": "poco_viento"
-      },
-      "bucear": {
-       "n": 9,
-       "m": "mar_tranquila"
-      },
-      "pescar": {
-       "n": 10,
-       "m": "mar_tranquila"
-      }
-     }
-    },
-    {
-     "de": 14,
-     "a": 20,
-     "viento": 5,
-     "racha": 14,
-     "dir": "S",
-     "lluvia": null,
-     "tormenta": null,
-     "niebla": 0,
-     "cielo": "nubes_altas",
-     "fondo": false,
-     "fuerza": 4,
-     "aviso": false,
-     "mar": 1,
-     "agua": 19,
-     "notas": {
-      "navegar": {
-       "n": 6,
-       "m": "poco_viento"
-      },
-      "bucear": {
-       "n": 9,
-       "m": "mar_tranquila"
-      },
-      "pescar": {
-       "n": 10,
-       "m": "mar_tranquila"
-      }
-     }
-    }
-   ]
-  },
   {
    "fecha": "2026-11-30",
    "cielo": [
@@ -108,12 +28,12 @@
      "de": 8,
      "a": 14,
      "viento": 12,
-     "racha": 23,
-     "dir": "N",
+     "racha": 25,
+     "dir": "NE",
      "lluvia": null,
      "tormenta": null,
      "niebla": 0,
-     "cielo": "nuboso",
+     "cielo": "poco_nuboso",
      "fondo": false,
      "fuerza": 4,
      "aviso": false,
@@ -137,21 +57,21 @@
     {
      "de": 14,
      "a": 20,
-     "viento": 9,
-     "racha": 20,
-     "dir": "SE",
+     "viento": 14,
+     "racha": 25,
+     "dir": "E",
      "lluvia": null,
      "tormenta": null,
      "niebla": 0,
      "cielo": "despejado",
      "fondo": false,
-     "fuerza": null,
+     "fuerza": 4,
      "aviso": false,
      "mar": 2,
      "agua": 20,
      "notas": {
       "navegar": {
-       "n": 6,
+       "n": 8,
        "m": "marejada"
       },
       "bucear": {
@@ -187,13 +107,13 @@
     {
      "de": 8,
      "a": 14,
-     "viento": 10,
-     "racha": null,
-     "dir": "E",
-     "lluvia": 0,
-     "tormenta": 0,
+     "viento": 13,
+     "racha": 26,
+     "dir": "NE",
+     "lluvia": null,
+     "tormenta": null,
      "niebla": 0,
-     "cielo": "poco_nuboso",
+     "cielo": "despejado",
      "fondo": false,
      "fuerza": null,
      "aviso": false,
@@ -201,7 +121,7 @@
      "agua": 20,
      "notas": {
       "navegar": {
-       "n": 6,
+       "n": 8,
        "m": "marejada"
       },
       "bucear": {
@@ -217,13 +137,13 @@
     {
      "de": 14,
      "a": 20,
-     "viento": 10,
-     "racha": null,
+     "viento": 15,
+     "racha": 29,
      "dir": "E",
-     "lluvia": 20,
-     "tormenta": 0,
+     "lluvia": null,
+     "tormenta": null,
      "niebla": 0,
-     "cielo": "intervalos",
+     "cielo": "despejado",
      "fondo": false,
      "fuerza": null,
      "aviso": false,
@@ -231,11 +151,11 @@
      "agua": 20,
      "notas": {
       "navegar": {
-       "n": 6,
+       "n": 8,
        "m": "marejada"
       },
       "bucear": {
-       "n": 5,
+       "n": 4,
        "m": "marejada"
       },
       "pescar": {
@@ -249,17 +169,17 @@
  ],
  "costera": {
   "zona": "Aguas costeras de Málaga",
-  "texto": "Variable 1 o 2, arreciando a E o NE 2 o 3 de madrugada, y a 3 o 4 al final. Rizada o marejadilla.",
-  "elaborado": "2026-11-29T12:00:00",
-  "inicio": "2026-11-29T12:00:00",
-  "fin": "2026-11-30T12:00:00",
+  "texto": "Variable 2 tendiendo a E y NE 2 a 4. Rizada aumentando a marejadilla o marejada.",
+  "elaborado": "2026-11-29T20:00:00",
+  "inicio": "2026-11-29T20:00:00",
+  "fin": "2026-11-30T20:00:00",
   "fuerza": [
-   1,
+   2,
    4
   ],
   "mar": [
    0,
-   1
+   2
   ],
   "fondo": false,
   "fondo_m": null,
