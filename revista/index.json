@@ -78,5 +78,21 @@
    "es": "2026-11-24-es.html",
    "en": "2026-11-24-en.html"
   }
+ },
+ {
+  "numero": "2026-12-01",
+  "fecha": {
+   "es": "Semana del 1 de diciembre de 2026",
+   "en": "Week of 1 December 2026",
+   "ru": "Week of 1 December 2026"
+  },
+  "titulos": {
+   "es": "El agua cae 2,0 °C tras el poniente",
+   "en": "Water drops 2.0 °C after westerly winds"
+  },
+  "archivos": {
+   "es": "2026-12-01-es.html",
+   "en": "2026-12-01-en.html"
+  }
  }
 ]
