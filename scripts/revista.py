@@ -18,8 +18,9 @@ El circuito, todo en GitHub Actions y sin servidor:
      plantilla de abajo: la IA no escribe ninguna cifra.
   2. `abrir` crea una incidencia con la etiqueta «revista» que menciona a Jose:
      GitHub se la manda por correo con los enlaces a la vista previa.
-  3. Jose responde a ese correo (o comenta en la incidencia). `revista-revision.yml`
-     ejecuta `revisar`: «OK» → se publica en seawithjose.es/revista/ y se programa en Brevo para el día y la hora
+  3. Jose pulsa «Aprobar y enviar» (enlace a la página del Apps Script de Gmail, que lanza el evento
+     «revista-aprobar») o responde a ese correo / comenta en la incidencia. `revista-revision.yml`
+     ejecuta `revisar`: botón u «OK» → se publica en seawithjose.es/revista/ y se programa en Brevo para el día y la hora
      de envío (si ya han pasado, sale en el momento); cualquier otra cosa → la IA aplica los cambios y sale la
      versión siguiente.
 
@@ -55,8 +56,8 @@ CONTADOR = ('<script data-goatcounter="https://seawithjose.goatcounter.com/count
             'src="https://gc.zgo.at/count.js"></script>')
 LAT, LON = 36.47, -4.95                       # frente a Puerto Banús
 IDIOMAS = ("es", "en")
-DIA_ENVIO = 1                                 # 0 lunes … 6 domingo (martes; más adelante, domingo = 6)
-HORA_ENVIO = (14, 0)                          # hora de Madrid (más adelante, (17, 0))
+DIA_ENVIO = 0                                 # 0 lunes … 6 domingo (lunes desde el 01-12-2026)
+HORA_ENVIO = (13, 30)                         # hora de Madrid
 DIAS = 7                                      # días que repasa cada número
 
 MODELO = os.environ.get("REVISTA_MODELO") or "gpt-5.6-terra"
@@ -95,7 +96,8 @@ TXT = {
            "graf_semana_alt": "Gráfica: temperatura del agua y viento de cada día de la semana pasada",
            "graf_plan_alt": "Gráfica: viento, rachas, olas, marea y probabilidad de lluvia de la semana que viene, hora a hora",
            "aviso": "Borrador para tu aprobación · versión {v}", "foto": "Foto",
-           "aviso_p": "Responde «OK» al correo de GitHub (o comenta en la incidencia) y se publica y se programa el envío. Si quieres cambios, escríbelos en tu respuesta."},
+           "aviso_p": "Pulsa «Aprobar y enviar» y se publica y se programa el envío. Si quieres cambios, escríbelos en la incidencia de GitHub.",
+           "boton": "Aprobar y enviar"},
     "en": {"nombre": "Sea Conditions Report", "de": "Sea With Jose · Marbella", "num": "No.", "semana": "Week of {d}",
            "meses": "January February March April May June July August September October November December".split(),
            "mar_h": "The sea", "agua": "Water (weekly average)", "rango": "min {a} · max {b} °C",
@@ -124,7 +126,8 @@ TXT = {
            "graf_semana_alt": "Chart: water temperature and wind for each day of last week",
            "graf_plan_alt": "Chart: wind, gusts, waves, tide and chance of rain for the week ahead, hour by hour",
            "aviso": "Draft for your approval · version {v}", "foto": "Photo",
-           "aviso_p": "Reply “OK” to the GitHub email (or comment on the issue) and it will be published and scheduled."},
+           "aviso_p": "Press “Approve and send” and it will be published and scheduled. For changes, write them on the GitHub issue.",
+           "boton": "Approve and send"},
 }
 
 
@@ -144,6 +147,23 @@ def pedir_json(url, datos=None, cabeceras=None, metodo=None, timeout=60):
             return json.loads(texto) if texto.strip() else {}
     except urllib.error.HTTPError as e:
         raise RuntimeError(f"{metodo or 'GET'} {url} -> {e.code}: {e.read().decode('utf-8', 'replace')[:600]}") from e
+
+
+def enlace_aprobar(numero, version):
+    """Botón de aprobación: la página del Apps Script de Gmail (solo la abre Jose con su cuenta de Google), que pide
+    a GitHub el envío (evento «revista-aprobar»). Sin REVISTA_APROBAR_URL, None (se aprueba con «OK»)."""
+    url = os.environ.get("REVISTA_APROBAR_URL", "").strip()
+    return f"{url}?{urllib.parse.urlencode({'n': numero, 'v': version})}" if url else None
+
+
+def texto_aprobar(numero, version):
+    """Lo que se dice en la incidencia para aprobar la versión `version`."""
+    enlace = enlace_aprobar(numero, version)
+    if enlace:
+        return (f"### [✅ Aprobar y enviar la versión {version}]({enlace})\n\n"
+                "Pulsa el enlace y, en la página que se abre, el botón «Aprobar y enviar». **Cambios**: escríbelos "
+                "aquí («quita…», «más corto…») y llega una versión nueva.")
+    return "Responde **OK** para enviar, o escribe los cambios."
 
 
 def numero_de(fecha):
@@ -495,7 +515,11 @@ def montar(numero, version, contenido, mar, lang, modo):
         aviso = (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:640px;margin:0 0 14px;">'
                  f'<tr><td style="background:#FFF4D1;border:2px solid {COLOR["amarillo"]};padding:14px 18px;'
                  f'font:14px/1.5 Arial,Helvetica,sans-serif;color:{COLOR["tinta"]};"><strong>{esc(t["aviso"].format(v=version))}</strong><br>'
-                 f'{esc(t["aviso_p"])}</td></tr></table>')
+                 f'{esc(t["aviso_p"])}'
+                 + (f'<br><a href="{esc(enlace_aprobar(numero, version))}" style="display:inline-block;margin-top:10px;padding:11px 20px;'
+                    f'background:{COLOR["tinta"]};color:#fff;font-weight:bold;text-decoration:none;border-radius:4px;">'
+                    f'{esc(t["boton"])}</a>' if enlace_aprobar(numero, version) else "")
+                 + '</td></tr></table>')
     if modo == "brevo":
         enlaces_pie = (f'<a href="{{{{ mirror }}}}" style="color:#fff;">{esc(t["web"])}</a> · '
                        f'<a href="{{{{ unsubscribe }}}}" style="color:#fff;">{esc(t["baja"])}</a>')
@@ -709,12 +733,10 @@ def cmd_abrir():
               f"**{asunto_es}**\n\n"
               f"- Vista previa en español: {v['es']}\n- Vista previa en inglés: {v['en']}\n\n"
               "(Los enlaces tardan unos 10 minutos en funcionar: si da error 404, espera un poco y vuelve a abrirlo.)\n\n"
-              "**Responde a este correo** (o comenta aquí):\n"
-              f"- **OK** → se publica en la web y se programa el envío a los suscritos de cada idioma para el "
+              + texto_aprobar(e["numero"], e["version"]) + "\n\n"
+              f"Al aprobarlo se publica en la web y se programa el envío a los suscritos de cada idioma para el "
               f"{fecha_larga(salida_de(e['numero']), 'es')} a las {HORA_ENVIO[0]}:{HORA_ENVIO[1]:02d} "
-              "(si apruebas más tarde, sale en el momento).\n"
-              "- **Cualquier cambio** («quita la noticia de…», «el editorial más corto», «añade que…») → "
-              "llega una versión nueva para revisar.\n"
+              "(si apruebas más tarde, sale en el momento).\n\n"
               + aviso_fotos(e))
     r = github("/issues", {"title": f"Parte de condiciones del mar nº {e['numero']} · borrador", "body": cuerpo,
                            "labels": ["revista"], "assignees": [editor()]})
@@ -749,11 +771,24 @@ def limpiar_respuesta(texto):
 
 
 def cmd_revisar():
+    boton = os.environ.get("REVISTA_NUMERO", "").strip()      # aprobado con el botón (evento «revista-aprobar»)
     m = re.search(r"nº (\d{4}-\d{2}-(?:\d{2}|[12]))", os.environ.get("ISSUE_TITLE", ""))
-    if not m or not os.path.exists(ruta_estado(m.group(1))):
+    numero = boton or (m.group(1) if m else "")
+    if not numero or not os.path.exists(ruta_estado(numero)):
         salida("No encuentro el borrador de esta incidencia.")
         return
-    e = json.load(open(ruta_estado(m.group(1)), encoding="utf-8"))
+    e = json.load(open(ruta_estado(numero), encoding="utf-8"))
+    if boton:
+        if e["estado"] == "publicado":
+            salida(f"El nº {e['numero']} ya está publicado y enviado; el botón no ha hecho nada.")
+            return
+        pedida = os.environ.get("REVISTA_VERSION", "").strip()
+        if pedida and pedida != str(e["version"]):
+            salida(f"Has pulsado el botón de la versión {pedida}, pero ya hay una más nueva (la {e['version']}): "
+                   "no he enviado nada.\n\n" + texto_aprobar(e["numero"], e["version"]))
+            return
+        publicar(e)
+        return
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", e["numero"]):
         salida(f"El nº {e['numero']} es de la revista quincenal antigua, con noticias; ya no se publica ni se envía.",
                cerrar=True)
@@ -790,7 +825,7 @@ def cmd_revisar():
     v = enlaces_vista(e)
     salida(f"Versión {e['version']} lista.\n\n**Cambios:** " + ("; ".join(cambios) or "—")
            + (f"\n\n**No he podido:** {'; '.join(r['cambios_no_aplicados'])}" if r.get("cambios_no_aplicados") else "")
-           + f"\n\n- Español: {v['es']}\n- Inglés: {v['en']}\n\nResponde **OK** para enviar, o más cambios.")
+           + f"\n\n- Español: {v['es']}\n- Inglés: {v['en']}\n\n" + texto_aprobar(e["numero"], e["version"]))
 
 
 def brevo(ruta, datos=None, metodo="POST"):
@@ -870,7 +905,15 @@ def cmd_comentar():
     if not os.path.exists(SALIDA_TMP):
         return
     s = json.load(open(SALIDA_TMP, encoding="utf-8"))
-    n = os.environ["ISSUE_NUMBER"]
+    n = os.environ.get("ISSUE_NUMBER", "").strip()
+    if not n:                                    # aprobado con el botón: la incidencia abierta de ese número
+        numero = os.environ.get("REVISTA_NUMERO", "").strip()
+        abiertas = github("/issues?state=open&labels=revista&per_page=50")
+        n = next((str(i["number"]) for i in abiertas if f"nº {numero} " in i["title"]), "")
+        if not n:
+            print(s["comentario"])
+            os.remove(SALIDA_TMP)
+            return
     github(f"/issues/{n}/comments", {"body": s["comentario"]})
     if s.get("cerrar"):
         github(f"/issues/{n}", {"state": "closed"}, "PATCH")

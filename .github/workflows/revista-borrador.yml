@@ -1,24 +1,25 @@
 name: Parte del mar · borrador
 
-# Cada martes de madrugada prepara el número de la semana (el tiempo en Marbella) y abre una incidencia para que
-# Jose lo apruebe por correo; al aprobarlo se programa en Brevo para el martes a las 14:00 (DIA_ENVIO y HORA_ENVIO
-# en scripts/revista.py). Para pasarlo al domingo a las 17:00: aquí los tres cron con día 0 (p. ej. "17 1 * * 0"), y en revista.py DIA_ENVIO = 6 y
-# HORA_ENVIO = (17, 0).
+# Cada lunes de madrugada prepara el número de la semana (el tiempo en Marbella) y abre una incidencia con el botón
+# «Aprobar y enviar»; al aprobarlo se programa en Brevo para el lunes a las 13:30 (DIA_ENVIO y HORA_ENVIO en
+# scripts/revista.py). El arranque principal lo da el Apps Script de Gmail (scripts/gmail_bitacora.gs) el lunes a
+# partir de las 05:00 de Madrid con el evento «revista» y auto=true, porque GitHub retrasa mucho los cron (el
+# 01-12-2026, más de 12 h); los cron de abajo son el respaldo.
 # A mano (Run workflow) se puede pedir un número concreto (la fecha de envío, AAAA-MM-DD) y dejar notas para la IA.
 on:
   schedule:
     # GitHub retrasa mucho las tareas programadas (en noviembre de 2026 llegaban con 8 h de retraso, después de la hora
     # de envío), así que se lanza tres veces de madrugada en minutos poco concurridos; la primera que entra hace el
     # borrador y las demás ven que ya existe y no hacen nada.
-    - cron: "17 1 * * 2"          # martes 01:17 UTC
-    - cron: "43 3 * * 2"          # martes 03:43 UTC
-    - cron: "29 5 * * 2"          # martes 05:29 UTC
+    - cron: "17 1 * * 1"          # lunes 01:17 UTC
+    - cron: "43 3 * * 1"          # lunes 03:43 UTC
+    - cron: "29 5 * * 1"          # lunes 05:29 UTC
   repository_dispatch:            # lo lanza el correo a la dirección de la Bitácora (Apps Script de Gmail)
     types: [revista]
   workflow_dispatch:
     inputs:
       numero:
-        description: "Fecha de envío (AAAA-MM-DD). Vacío = el próximo martes (o hoy, si es martes)."
+        description: "Fecha de envío (AAAA-MM-DD). Vacío = el próximo lunes (o hoy, si es lunes)."
         required: false
       notas:
         description: "Indicaciones para la IA (opcional)"
@@ -40,7 +41,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: ¿Ya está el borrador de esta semana?
         id: hecho
-        if: github.event_name == 'schedule'
+        # cron y arranque automático del Apps Script: solo el primero que llega hace el borrador
+        if: github.event_name == 'schedule' || github.event.client_payload.auto == true
         run: |
           f="revista/borradores/$(date -u +%Y-%m-%d).json"
           if [ -f "$f" ]; then echo "Ya existe $f: no se repite."; echo "si=1" >> "$GITHUB_OUTPUT"; fi
@@ -57,6 +59,7 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           REVISTA_MODELO: ${{ vars.REVISTA_MODELO }}
           REVISTA_NOTAS: ${{ inputs.notas || github.event.client_payload.notas }}
+          REVISTA_APROBAR_URL: ${{ vars.REVISTA_APROBAR_URL }}
         run: python scripts/revista.py borrador "${{ inputs.numero || github.event.client_payload.numero }}"
       - name: Subir
         if: steps.hecho.outputs.si != '1'
@@ -74,4 +77,5 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REVISTA_EDITOR: ${{ vars.REVISTA_EDITOR }}
+          REVISTA_APROBAR_URL: ${{ vars.REVISTA_APROBAR_URL }}
         run: python scripts/revista.py abrir

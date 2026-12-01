@@ -1,10 +1,14 @@
 name: Parte del mar · revisión
 
-# Cuando Jose contesta a la incidencia del borrador (desde el correo de GitHub o en la web):
-# «OK» → se publica en la web y se envía con Brevo; otra cosa → la IA aplica los cambios y sale una versión nueva.
+# Botón «Aprobar y enviar» (la página del Apps Script de Gmail lanza el evento «revista-aprobar» con el número y la
+# versión) → se publica en la web y se programa/envía con Brevo.
+# Comentario de Jose en la incidencia del borrador: «OK» → igual que el botón; otra cosa → la IA aplica los cambios
+# y sale una versión nueva.
 on:
   issue_comment:
     types: [created]
+  repository_dispatch:
+    types: [revista-aprobar]
 
 permissions:
   contents: write
@@ -17,9 +21,10 @@ concurrency:
 jobs:
   revisar:
     if: >-
+      github.event_name == 'repository_dispatch' || (
       contains(github.event.issue.labels.*.name, 'revista') &&
       github.event.issue.state == 'open' &&
-      github.event.comment.user.login == github.repository_owner
+      github.event.comment.user.login == github.repository_owner)
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -38,6 +43,9 @@ jobs:
           REVISTA_RESPONDER: ${{ vars.REVISTA_RESPONDER }}
           ISSUE_TITLE: ${{ github.event.issue.title }}
           COMMENT_BODY: ${{ github.event.comment.body }}
+          REVISTA_NUMERO: ${{ github.event.client_payload.numero }}
+          REVISTA_VERSION: ${{ github.event.client_payload.version }}
+          REVISTA_APROBAR_URL: ${{ vars.REVISTA_APROBAR_URL }}
         run: python scripts/revista.py revisar
       - name: Subir
         run: |
@@ -45,7 +53,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A              # todo lo que haya generado build.py (con una lista fija, un fichero borrado lo rompía)
           git diff --cached --quiet && exit 0
-          git commit -m "Bitácora: revisión de la incidencia #${{ github.event.issue.number }}"
+          git commit -m "Parte del mar: revisión ${{ github.event.issue.number && format('de la incidencia #{0}', github.event.issue.number) || format('(botón, nº {0})', github.event.client_payload.numero) }}"
           for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; git rebase --abort 2>/dev/null; sleep 5; done
           exit 1
       - name: Contestar en la incidencia
@@ -53,4 +61,5 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
+          REVISTA_NUMERO: ${{ github.event.client_payload.numero }}
         run: python scripts/revista.py comentar
