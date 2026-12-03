@@ -252,8 +252,9 @@ def svg_mapa(t):
 def imagen(nombre, anchos, alt, prefijo, clase="", sizes="(max-width: 900px) 100vw, 50vw", carga="lazy"):
     srcset = ", ".join(f"{prefijo}assets/fotos/{nombre}-{a}.webp {a}w" for a in anchos)
     clase_attr = f' class="{clase}"' if clase else ""
+    prioridad = ' fetchpriority="high"' if carga == "eager" else ""  # la foto principal, la primera que pinta
     return (f'<img{clase_attr} src="{prefijo}assets/fotos/{nombre}-{anchos[0]}.webp" srcset="{srcset}" '
-            f'sizes="{sizes}" alt="{esc(alt)}" loading="{carga}" decoding="async">')
+            f'sizes="{sizes}" alt="{esc(alt)}" loading="{carga}"{prioridad} decoding="async">')
 
 
 # ─────────────────────────────── piezas comunes ───────────────────────────────
@@ -364,7 +365,11 @@ def json_ld(t, lang):
         "founder": {"@type": "Person", "name": "José María Hinojosa Figueira",
                     "jobTitle": "Yacht captain, oceanographer and diving instructor"},
     }
-    return f'<script type="application/ld+json">{json.dumps(datos, ensure_ascii=False)}</script>\n'
+    faq = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang,
+           "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+                          for q, a in t["faq"]]}
+    return (f'<script type="application/ld+json">{json.dumps(datos, ensure_ascii=False)}</script>\n'
+            f'<script type="application/ld+json">{json.dumps(faq, ensure_ascii=False)}</script>\n')
 
 
 def datos_pagina(datos):
@@ -528,7 +533,7 @@ def portada(lang):
 </section>
 """
     faq = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in t["faq"])
-    precarga = (f'<link rel="preload" as="image" imagesrcset="{prefijo}assets/fotos/petit-puerto-600.webp 600w, '
+    precarga = (f'<link rel="preload" as="image" fetchpriority="high" imagesrcset="{prefijo}assets/fotos/petit-puerto-600.webp 600w, '
                 f'{prefijo}assets/fotos/petit-puerto-1086.webp 1086w" imagesizes="(max-width: 900px) 100vw, 44vw">\n')
 
     cuerpo = f"""
