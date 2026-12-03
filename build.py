@@ -701,7 +701,7 @@ def portada(lang):
         <svg viewBox="0 0 24 24" aria-hidden="true"><path class="altavoz" d="M4 9h4l5-4v14l-5-4H4z"/><path class="ondas" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="tachado" d="M16 9l6 6M22 9l-6 6"/></svg>
         <span class="sonido-texto">{esc(t["pesca_video_sonido"])}</span>
       </button>
-    </figure>{foto_pesca("pesca-velero")}{foto_pesca("pesca-abadejo")}{foto_pesca("pesca-pargo", (480, 768))}
+    </figure>{foto_pesca("pesca-velero")}{foto_pesca("pesca-abadejo")}{foto_pesca("pesca-pargo", (480, 768))}{foto_pesca("pesca-denton")}
   </div>
 </section>
 
