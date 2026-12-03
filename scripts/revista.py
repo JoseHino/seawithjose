@@ -525,9 +525,32 @@ def montar(numero, version, contenido, mar, lang, modo):
                        f'<a href="{{{{ unsubscribe }}}}" style="color:#fff;">{esc(t["baja"])}</a>')
     else:
         enlaces_pie = f'<a href="{DOMINIO}/{"es/" if lang == "es" else ""}revista.html" style="color:#fff;">seawithjose.es</a>'
+    titulo = esc(c.get("asunto"))
+    cabeza_web = ""
+    if modo == "web":
+        # para buscadores: título con la marca, descripción, canonical, la versión en el otro idioma y Article
+        url = f"{DOMINIO}/revista/{numero}-{lang}.html"
+        foto = ((mar or {}).get("portada") or {}).get("url") or f"{DOMINIO}/assets/compartir.jpg"
+        titulo = f'{esc(c.get("asunto"))} · Sea With Jose'
+        alternas = "".join(f'<link rel="alternate" hreflang="{l}" href="{DOMINIO}/revista/{numero}-{l}.html">' for l in IDIOMAS)
+        articulo = {"@context": "https://schema.org", "@type": "Article", "headline": c.get("asunto", ""),
+                    "description": c.get("entradilla", ""), "image": foto, "inLanguage": lang, "url": url,
+                    "datePublished": numero if re.fullmatch(r"\d{4}-\d{2}-\d{2}", numero) else None,
+                    "author": {"@type": "Person", "name": "Jose", "url": f"{DOMINIO}/{'es/' if lang == 'es' else ''}"},
+                    "publisher": {"@type": "Organization", "name": "Sea With Jose", "url": f"{DOMINIO}/"},
+                    "isPartOf": {"@type": "Periodical", "name": t["nombre"]}}
+        articulo = {k: v for k, v in articulo.items() if v}
+        cabeza_web = (f'<meta name="description" content="{esc(c.get("entradilla"))}">'
+                      f'<link rel="canonical" href="{url}">{alternas}'
+                      f'<meta property="og:type" content="article"><meta property="og:site_name" content="Sea With Jose">'
+                      f'<meta property="og:title" content="{esc(c.get("asunto"))}"><meta property="og:description" content="{esc(c.get("entradilla"))}">'
+                      f'<meta property="og:url" content="{url}"><meta property="og:image" content="{esc(foto)}">'
+                      f'<link rel="icon" href="/favicon.svg" type="image/svg+xml">'
+                      f'<script type="application/ld+json">{json.dumps(articulo, ensure_ascii=False)}</script>')
+    etiqueta = "h1" if modo == "web" else "div"   # en la web, el titular es el H1 de la página
     return f"""<!doctype html>
 <html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-{'<meta name="robots" content="noindex">' if modo == "borrador" else ''}{CONTADOR if modo == "web" else ''}<title>{esc(c.get("asunto"))}</title></head>
+{'<meta name="robots" content="noindex">' if modo == "borrador" else ''}{CONTADOR if modo == "web" else ''}<title>{titulo}</title>{cabeza_web}</head>
 <body style="margin:0;padding:0;background:{COLOR["cielo"]};">
 <div style="display:none;max-height:0;overflow:hidden;opacity:0;">{esc(c.get("entradilla"))}</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:{COLOR["cielo"]};"><tr><td align="center" style="padding:24px 12px;">
@@ -545,7 +568,7 @@ def montar(numero, version, contenido, mar, lang, modo):
   </td></tr>
   {bloque_portada(mar, lang)}
   <tr><td style="padding:26px 30px 0;font:17px/1.6 Arial,Helvetica,sans-serif;color:{COLOR["tinta"]};">
-    <div style="font:800 24px/1.25 Arial,Helvetica,sans-serif;color:{COLOR["marino"]};margin-bottom:10px;">{esc(c.get("asunto"))}</div>
+    <{etiqueta} style="margin:0 0 10px;font:800 24px/1.25 Arial,Helvetica,sans-serif;color:{COLOR["marino"]};">{esc(c.get("asunto"))}</{etiqueta}>
     {"".join(f'<p style="margin:0 0 12px;">{texto_html(p)}</p>' for p in str(c.get("editorial", "")).split(chr(10) + chr(10)) if p.strip())}
   </td></tr>
   {bloque_tiempo(c, mar, lang)}

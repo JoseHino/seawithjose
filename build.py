@@ -16,6 +16,7 @@ import html
 import json
 import math
 import os
+import re
 import sys
 import urllib.parse
 
@@ -1079,6 +1080,19 @@ def main():
             alternas = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{DOMINIO}/{carpeta(l)}{ruta}"/>'
                                for l in IDIOMAS)
             urls.append(f"<url><loc>{DOMINIO}/{carpeta(lang)}{ruta}</loc><lastmod>{hoy}</lastmod>{alternas}</url>")
+    # cada número publicado de la revista, en sus idiomas (revista/index.json lo mantiene scripts/revista.py)
+    try:
+        numeros = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "revista", "index.json"),
+                                 encoding="utf-8"))
+    except (OSError, ValueError):
+        numeros = []
+    for n in numeros:
+        archivos = n.get("archivos", {})
+        alternas = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{DOMINIO}/revista/{a}"/>'
+                           for l, a in archivos.items())
+        fecha = n["numero"] if re.fullmatch(r"\d{4}-\d{2}-\d{2}", n["numero"]) else hoy
+        for a in archivos.values():
+            urls.append(f"<url><loc>{DOMINIO}/revista/{a}</loc><lastmod>{fecha}</lastmod>{alternas}</url>")
     escribir("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
                             'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(urls) + "\n</urlset>\n")
     escribir("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {DOMINIO}/sitemap.xml\n")
