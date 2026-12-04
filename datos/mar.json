@@ -1,91 +1,11 @@
 {
- "generado": "2026-12-03T10:18:27Z",
+ "generado": "2026-12-04T07:19:27Z",
  "elaborado": {
-  "playa": "2026-12-03T05:51:21",
-  "horas": "2026-12-03T09:13:08"
+  "playa": "2026-12-04T05:51:23",
+  "horas": "2026-12-04T07:05:10"
  },
  "fuente": "Información elaborada por la Agencia Estatal de Meteorología (AEMET)",
  "dias": [
-  {
-   "fecha": "2026-12-03",
-   "cielo": [
-    "nuboso",
-    "nuboso"
-   ],
-   "viento": [
-    "flojo",
-    "moderado"
-   ],
-   "oleaje": [
-    "moderado",
-    "moderado"
-   ],
-   "agua": 19,
-   "maxima": 20,
-   "uv": 2,
-   "tramos": [
-    {
-     "de": 8,
-     "a": 14,
-     "viento": 19,
-     "racha": 35,
-     "dir": "NE",
-     "lluvia": null,
-     "tormenta": null,
-     "niebla": 0,
-     "cielo": "cubierto",
-     "fondo": false,
-     "fuerza": 5,
-     "aviso": false,
-     "mar": 3,
-     "agua": 19,
-     "notas": {
-      "navegar": {
-       "n": 4,
-       "m": "mar_fuerte"
-      },
-      "bucear": {
-       "n": 1,
-       "m": "mar_fuerte"
-      },
-      "pescar": {
-       "n": 3,
-       "m": "mar_fuerte"
-      }
-     }
-    },
-    {
-     "de": 14,
-     "a": 20,
-     "viento": 19,
-     "racha": 34,
-     "dir": "E",
-     "lluvia": null,
-     "tormenta": null,
-     "niebla": 0,
-     "cielo": "poco_nuboso",
-     "fondo": false,
-     "fuerza": 5,
-     "aviso": false,
-     "mar": 3,
-     "agua": 19,
-     "notas": {
-      "navegar": {
-       "n": 4,
-       "m": "mar_fuerte"
-      },
-      "bucear": {
-       "n": 1,
-       "m": "mar_fuerte"
-      },
-      "pescar": {
-       "n": 3,
-       "m": "mar_fuerte"
-      }
-     }
-    }
-   ]
-  },
   {
    "fecha": "2026-12-04",
    "cielo": [
@@ -107,30 +27,30 @@
     {
      "de": 8,
      "a": 14,
-     "viento": 17,
-     "racha": 33,
+     "viento": 16,
+     "racha": 31,
      "dir": "NE",
      "lluvia": null,
      "tormenta": null,
      "niebla": 0,
-     "cielo": "poco_nuboso",
-     "fondo": false,
-     "fuerza": null,
+     "cielo": "nuboso",
+     "fondo": true,
+     "fuerza": 5,
      "aviso": false,
-     "mar": 2,
+     "mar": 3,
      "agua": 19,
      "notas": {
       "navegar": {
-       "n": 8,
-       "m": "marejada"
+       "n": 4,
+       "m": "mar_fuerte"
       },
       "bucear": {
-       "n": 4,
-       "m": "marejada"
+       "n": 1,
+       "m": "mar_fuerte"
       },
       "pescar": {
-       "n": 5,
-       "m": "marejada"
+       "n": 2,
+       "m": "mar_fuerte"
       }
      }
     },
@@ -138,29 +58,29 @@
      "de": 14,
      "a": 20,
      "viento": 18,
-     "racha": 33,
+     "racha": 32,
      "dir": "E",
      "lluvia": null,
      "tormenta": null,
      "niebla": 0,
      "cielo": "despejado",
-     "fondo": false,
-     "fuerza": null,
+     "fondo": true,
+     "fuerza": 5,
      "aviso": false,
-     "mar": 2,
+     "mar": 3,
      "agua": 19,
      "notas": {
       "navegar": {
-       "n": 8,
-       "m": "marejada"
+       "n": 4,
+       "m": "mar_fuerte"
       },
       "bucear": {
-       "n": 4,
-       "m": "marejada"
+       "n": 1,
+       "m": "mar_fuerte"
       },
       "pescar": {
-       "n": 5,
-       "m": "marejada"
+       "n": 2,
+       "m": "mar_fuerte"
       }
      }
     }
@@ -170,7 +90,7 @@
    "fecha": "2026-12-05",
    "cielo": [
     "despejado",
-    "despejado"
+    "nuboso"
    ],
    "viento": [
     "flojo",
@@ -187,11 +107,11 @@
     {
      "de": 8,
      "a": 14,
-     "viento": 15,
-     "racha": null,
-     "dir": "N",
-     "lluvia": 0,
-     "tormenta": 0,
+     "viento": 12,
+     "racha": 21,
+     "dir": "NE",
+     "lluvia": null,
+     "tormenta": null,
      "niebla": 0,
      "cielo": "nuboso",
      "fondo": false,
@@ -201,11 +121,11 @@
      "agua": 19,
      "notas": {
       "navegar": {
-       "n": 8,
+       "n": 6,
        "m": "marejada"
       },
       "bucear": {
-       "n": 4,
+       "n": 5,
        "m": "marejada"
       },
       "pescar": {
@@ -217,11 +137,11 @@
     {
      "de": 14,
      "a": 20,
-     "viento": 10,
-     "racha": null,
-     "dir": "E",
-     "lluvia": 0,
-     "tormenta": 0,
+     "viento": 12,
+     "racha": 23,
+     "dir": "SE",
+     "lluvia": null,
+     "tormenta": null,
      "niebla": 0,
      "cielo": "poco_nuboso",
      "fondo": false,
@@ -245,24 +165,104 @@
      }
     }
    ]
+  },
+  {
+   "fecha": "2026-12-06",
+   "cielo": [
+    "despejado",
+    "nuboso"
+   ],
+   "viento": [
+    "flojo",
+    "flojo"
+   ],
+   "oleaje": [
+    "moderado",
+    "débil"
+   ],
+   "agua": 18,
+   "maxima": 18,
+   "uv": 2,
+   "tramos": [
+    {
+     "de": 8,
+     "a": 14,
+     "viento": 10,
+     "racha": null,
+     "dir": "N",
+     "lluvia": 0,
+     "tormenta": 0,
+     "niebla": 0,
+     "cielo": "poco_nuboso",
+     "fondo": false,
+     "fuerza": null,
+     "aviso": false,
+     "mar": 2,
+     "agua": 18,
+     "notas": {
+      "navegar": {
+       "n": 6,
+       "m": "marejada"
+      },
+      "bucear": {
+       "n": 5,
+       "m": "marejada"
+      },
+      "pescar": {
+       "n": 5,
+       "m": "marejada"
+      }
+     }
+    },
+    {
+     "de": 14,
+     "a": 20,
+     "viento": 10,
+     "racha": null,
+     "dir": "E",
+     "lluvia": 90,
+     "tormenta": 60,
+     "niebla": 0,
+     "cielo": "tormenta",
+     "fondo": false,
+     "fuerza": null,
+     "aviso": false,
+     "mar": 1,
+     "agua": 18,
+     "notas": {
+      "navegar": {
+       "n": 3,
+       "m": "tormenta"
+      },
+      "bucear": {
+       "n": 3,
+       "m": "tormenta"
+      },
+      "pescar": {
+       "n": 3,
+       "m": "tormenta"
+      }
+     }
+    }
+   ]
   }
  ],
  "costera": {
   "zona": "Aguas costeras de Málaga",
-  "texto": "E y NE 3 a 5. Marejada a fuerte marejada.",
-  "elaborado": "2026-12-02T20:00:00",
-  "inicio": "2026-12-02T20:00:00",
-  "fin": "2026-12-03T20:00:00",
+  "texto": "E y NE 3 a 5. Marejada a fuerte marejada, temporalmente marejadilla cerca de a costa con mar de fondo del SE de 1 m.",
+  "elaborado": "2026-12-03T20:00:00",
+  "inicio": "2026-12-03T20:00:00",
+  "fin": "2026-12-04T20:00:00",
   "fuerza": [
    3,
    5
   ],
   "mar": [
-   2,
+   1,
    3
   ],
-  "fondo": false,
-  "fondo_m": null,
+  "fondo": true,
+  "fondo_m": 1,
   "aviso": null
  }
 }
