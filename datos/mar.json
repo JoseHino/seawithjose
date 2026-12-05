@@ -1,91 +1,11 @@
 {
- "generado": "2026-12-05T14:26:12Z",
+ "generado": "2026-12-05T23:16:26Z",
  "elaborado": {
   "playa": "2026-12-05T08:51:21",
-  "horas": "2026-12-05T14:17:09"
+  "horas": "2026-12-05T20:59:07"
  },
  "fuente": "Información elaborada por la Agencia Estatal de Meteorología (AEMET)",
  "dias": [
-  {
-   "fecha": "2026-12-05",
-   "cielo": [
-    "despejado",
-    "nuboso"
-   ],
-   "viento": [
-    "flojo",
-    "flojo"
-   ],
-   "oleaje": [
-    "moderado",
-    "moderado"
-   ],
-   "agua": 19,
-   "maxima": 19,
-   "uv": 2,
-   "tramos": [
-    {
-     "de": 8,
-     "a": 14,
-     "viento": 12,
-     "racha": 23,
-     "dir": "NE",
-     "lluvia": null,
-     "tormenta": null,
-     "niebla": 0,
-     "cielo": "cubierto",
-     "fondo": false,
-     "fuerza": null,
-     "aviso": false,
-     "mar": 2,
-     "agua": 19,
-     "notas": {
-      "navegar": {
-       "n": 6,
-       "m": "marejada"
-      },
-      "bucear": {
-       "n": 5,
-       "m": "marejada"
-      },
-      "pescar": {
-       "n": 5,
-       "m": "marejada"
-      }
-     }
-    },
-    {
-     "de": 14,
-     "a": 20,
-     "viento": 11,
-     "racha": 22,
-     "dir": "SE",
-     "lluvia": null,
-     "tormenta": null,
-     "niebla": 0,
-     "cielo": "nubes_altas",
-     "fondo": false,
-     "fuerza": 4,
-     "aviso": false,
-     "mar": 2,
-     "agua": 19,
-     "notas": {
-      "navegar": {
-       "n": 6,
-       "m": "marejada"
-      },
-      "bucear": {
-       "n": 5,
-       "m": "marejada"
-      },
-      "pescar": {
-       "n": 5,
-       "m": "marejada"
-      }
-     }
-    }
-   ]
-  },
   {
    "fecha": "2026-12-06",
    "cielo": [
@@ -107,13 +27,13 @@
     {
      "de": 8,
      "a": 14,
-     "viento": 10,
-     "racha": 26,
+     "viento": 8,
+     "racha": 16,
      "dir": "N",
      "lluvia": null,
      "tormenta": null,
      "niebla": 0,
-     "cielo": "nuboso",
+     "cielo": "lluvia_escasa",
      "fondo": false,
      "fuerza": 4,
      "aviso": false,
@@ -121,8 +41,8 @@
      "agua": 18,
      "notas": {
       "navegar": {
-       "n": 6,
-       "m": "marejada"
+       "n": 4,
+       "m": "poco_viento"
       },
       "bucear": {
        "n": 5,
@@ -145,7 +65,7 @@
      "niebla": 0,
      "cielo": "lluvia_escasa",
      "fondo": false,
-     "fuerza": null,
+     "fuerza": 4,
      "aviso": false,
      "mar": 2,
      "agua": 18,
@@ -188,12 +108,12 @@
      "de": 8,
      "a": 14,
      "viento": 25,
-     "racha": 40,
+     "racha": 41,
      "dir": "NE",
-     "lluvia": 95,
-     "tormenta": 60,
+     "lluvia": null,
+     "tormenta": null,
      "niebla": 0,
-     "cielo": "tormenta",
+     "cielo": "nuboso",
      "fondo": false,
      "fuerza": null,
      "aviso": false,
@@ -201,7 +121,7 @@
      "agua": 19,
      "notas": {
       "navegar": {
-       "n": 1,
+       "n": 3,
        "m": "mar_fuerte"
       },
       "bucear": {
@@ -217,13 +137,13 @@
     {
      "de": 14,
      "a": 20,
-     "viento": 15,
-     "racha": null,
-     "dir": "E",
-     "lluvia": 80,
-     "tormenta": 0,
+     "viento": 11,
+     "racha": 29,
+     "dir": "S",
+     "lluvia": null,
+     "tormenta": null,
      "niebla": 0,
-     "cielo": "lluvia",
+     "cielo": "poco_nuboso",
      "fondo": false,
      "fuerza": null,
      "aviso": false,
@@ -235,11 +155,11 @@
        "m": "mar_fuerte"
       },
       "bucear": {
-       "n": 1,
+       "n": 2,
        "m": "mar_fuerte"
       },
       "pescar": {
-       "n": 1,
+       "n": 3,
        "m": "mar_fuerte"
       }
      }
@@ -249,17 +169,17 @@
  ],
  "costera": {
   "zona": "Aguas costeras de Málaga",
-  "texto": "E o NE 2 a 4. Marejadilla.",
-  "elaborado": "2026-12-05T12:00:00",
-  "inicio": "2026-12-05T12:00:00",
-  "fin": "2026-12-06T12:00:00",
+  "texto": "E y NE 2 a 4 temporalmente N en el nordeste. Marejadilla localmente marejada por la tarde. Algún aguacero al final.",
+  "elaborado": "2026-12-05T20:00:00",
+  "inicio": "2026-12-05T20:00:00",
+  "fin": "2026-12-06T20:00:00",
   "fuerza": [
    2,
    4
   ],
   "mar": [
    1,
-   1
+   2
   ],
   "fondo": false,
   "fondo_m": null,
