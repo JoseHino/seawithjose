@@ -94,5 +94,21 @@
    "es": "2026-12-01-es.html",
    "en": "2026-12-01-en.html"
   }
+ },
+ {
+  "numero": "2026-12-07",
+  "fecha": {
+   "es": "Semana del 7 de diciembre de 2026",
+   "en": "Week of 7 December 2026",
+   "ru": "Week of 7 December 2026"
+  },
+  "titulos": {
+   "es": "El mar ganó 0,8 °C contra el frío habitual",
+   "en": "Sea temperature rose 0.8 °C against the seasonal trend"
+  },
+  "archivos": {
+   "es": "2026-12-07-es.html",
+   "en": "2026-12-07-en.html"
+  }
  }
 ]

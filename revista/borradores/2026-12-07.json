@@ -1,7 +1,7 @@
 {
  "numero": "2026-12-07",
  "version": 1,
- "estado": "pendiente",
+ "estado": "publicado",
  "mar": {
   "desde": "2026-11-30",
   "hasta": "2026-12-06",
@@ -974,6 +974,11 @@
  },
  "refs": {},
  "historial": [
-  "v1 · 2026-12-07 04:02 UTC · borrador"
- ]
+  "v1 · 2026-12-07 04:02 UTC · borrador",
+  "v1 · 2026-12-10 08:52 UTC · aprobado y publicado · es: campaña 22 enviada a la lista 7 (3 suscriptores) · en: campaña 23 enviada a la lista 8 (1 suscriptores)"
+ ],
+ "enviados": {
+  "es": 22,
+  "en": 23
+ }
 }
