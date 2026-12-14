@@ -110,5 +110,21 @@
    "es": "2026-12-07-es.html",
    "en": "2026-12-07-en.html"
   }
+ },
+ {
+  "numero": "2026-12-14",
+  "fecha": {
+   "es": "Semana del 14 de diciembre de 2026",
+   "en": "Week of 14 December 2026",
+   "ru": "Week of 14 December 2026"
+  },
+  "titulos": {
+   "es": "El agua cayó 1,5 °C en una semana",
+   "en": "Water temperature dropped 1.5 °C in a week"
+  },
+  "archivos": {
+   "es": "2026-12-14-es.html",
+   "en": "2026-12-14-en.html"
+  }
  }
 ]
