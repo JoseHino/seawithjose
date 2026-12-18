@@ -74,6 +74,8 @@ def horario():
     for idema, nombre in ESTACIONES.items():
         try:
             obs = datos(f"/observacion/convencional/datos/estacion/{idema}")
+            if not isinstance(obs, list):
+                raise RuntimeError(f"respuesta inesperada: {str(obs)[:200]}")
         except Exception as e:  # noqa: BLE001
             print(f"{idema}: sin datos ({e})")
             continue
@@ -125,6 +127,7 @@ def historico(desde=None):
             time.sleep(2)
         est["variables"] = sorted({k for f in est["dias"].values() for k in f})
         print(f"{idema} {nombre}: {len(est['dias'])} días · variables: {', '.join(est['variables'])}")
+    total["actualizado"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
     escribir("diario.json", total)
 
 
@@ -137,3 +140,11 @@ if __name__ == "__main__":
         historico()
     else:
         horario()
+        # Los diarios recientes, una vez al día en la primera pasada que
+        # llegue: la condición de hora del workflow (solo a las 06 UTC)
+        # casi nunca se cumplía porque GitHub retrasa los cron horas, y
+        # diario.json llevaba sin actualizarse desde el 16-11-2026.
+        diario = leer("diario.json", {})
+        hoy = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+        if str(diario.get("actualizado") or "")[:10] != hoy:
+            historico()
