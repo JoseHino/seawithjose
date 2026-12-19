@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-19T10:49:12Z",
+ "generado": "2026-12-19T15:55:44Z",
  "elaborado": {
   "playa": "2026-12-19T08:51:20",
-  "horas": "2026-12-19T08:53:08"
+  "horas": "2026-12-19T15:33:08"
  },
  "fuente": "Información elaborada por la Agencia Estatal de Meteorología (AEMET)",
  "dias": [
@@ -35,22 +35,22 @@
      "niebla": 0,
      "cielo": "lluvia_escasa",
      "fondo": false,
-     "fuerza": 7,
-     "aviso": true,
-     "mar": 4,
+     "fuerza": null,
+     "aviso": false,
+     "mar": 2,
      "agua": 17,
      "notas": {
       "navegar": {
-       "n": 1,
-       "m": "mar_fuerte"
+       "n": 7,
+       "m": "marejada"
       },
       "bucear": {
-       "n": 1,
-       "m": "mar_fuerte"
+       "n": 4,
+       "m": "marejada"
       },
       "pescar": {
-       "n": 1,
-       "m": "mar_fuerte"
+       "n": 4,
+       "m": "marejada"
       }
      }
     },
@@ -66,8 +66,8 @@
      "cielo": "lluvia_escasa",
      "fondo": false,
      "fuerza": 7,
-     "aviso": true,
-     "mar": 4,
+     "aviso": false,
+     "mar": 3,
      "agua": 17,
      "notas": {
       "navegar": {
@@ -115,22 +115,22 @@
      "niebla": 0,
      "cielo": "intervalos",
      "fondo": false,
-     "fuerza": null,
+     "fuerza": 7,
      "aviso": false,
-     "mar": 1,
+     "mar": 3,
      "agua": 16,
      "notas": {
       "navegar": {
-       "n": 10,
-       "m": "buen_viento"
+       "n": 2,
+       "m": "temporal"
       },
       "bucear": {
-       "n": 8,
-       "m": "viento"
+       "n": 1,
+       "m": "mar_fuerte"
       },
       "pescar": {
-       "n": 10,
-       "m": "mar_tranquila"
+       "n": 2,
+       "m": "temporal"
       }
      }
     },
@@ -249,20 +249,20 @@
  ],
  "costera": {
   "zona": "Aguas costeras de Málaga",
-  "texto": "W y SW 5 a 6 arreciando a 6 a 7 por la tarde. Rachas. Marejada o fuerte marejada aumentando a gruesa en el este. Algún aguacero.",
-  "elaborado": "2026-12-18T20:00:00",
-  "inicio": "2026-12-18T20:00:00",
-  "fin": "2026-12-19T20:00:00",
+  "texto": "W y NW 5 a 7, amainando NW 4 a 6 tras el mediodía. Marejada o fuerte marejada. Algún aguacero.",
+  "elaborado": "2026-12-19T12:00:00",
+  "inicio": "2026-12-19T12:00:00",
+  "fin": "2026-12-20T12:00:00",
   "fuerza": [
-   5,
+   4,
    7
   ],
   "mar": [
    2,
-   4
+   3
   ],
   "fondo": false,
   "fondo_m": null,
-  "aviso": "En aguas costeras de Málaga, Granada, Almería e isla de Alborán, W y SW 7 y olas de 2 a 3 m."
+  "aviso": null
  }
 }
