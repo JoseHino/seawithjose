@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-20T10:52:48Z",
+ "generado": "2026-12-20T16:11:22Z",
  "elaborado": {
   "playa": "2026-12-20T08:51:21",
-  "horas": "2026-12-20T08:57:08"
+  "horas": "2026-12-20T15:19:08"
  },
  "fuente": "Información elaborada por la Agencia Estatal de Meteorología (AEMET)",
  "dias": [
@@ -35,22 +35,22 @@
      "niebla": 0,
      "cielo": "intervalos",
      "fondo": false,
-     "fuerza": 7,
+     "fuerza": null,
      "aviso": false,
-     "mar": 3,
+     "mar": 1,
      "agua": 16,
      "notas": {
       "navegar": {
-       "n": 2,
-       "m": "temporal"
+       "n": 10,
+       "m": "buen_viento"
       },
       "bucear": {
-       "n": 1,
-       "m": "mar_fuerte"
+       "n": 8,
+       "m": "viento"
       },
       "pescar": {
-       "n": 2,
-       "m": "temporal"
+       "n": 10,
+       "m": "mar_tranquila"
       }
      }
     },
@@ -65,21 +65,21 @@
      "niebla": 0,
      "cielo": "despejado",
      "fondo": false,
-     "fuerza": 7,
+     "fuerza": 6,
      "aviso": false,
      "mar": 3,
      "agua": 16,
      "notas": {
       "navegar": {
-       "n": 2,
-       "m": "temporal"
+       "n": 1,
+       "m": "mar_fuerte"
       },
       "bucear": {
        "n": 1,
        "m": "mar_fuerte"
       },
       "pescar": {
-       "n": 2,
+       "n": 1,
        "m": "mar_fuerte"
       }
      }
@@ -115,22 +115,22 @@
      "niebla": 0,
      "cielo": "nubes_altas",
      "fondo": false,
-     "fuerza": null,
+     "fuerza": 6,
      "aviso": false,
-     "mar": 1,
+     "mar": 3,
      "agua": 16,
      "notas": {
       "navegar": {
-       "n": 6,
-       "m": "poco_viento"
+       "n": 1,
+       "m": "mar_fuerte"
       },
       "bucear": {
-       "n": 9,
-       "m": "mar_tranquila"
+       "n": 1,
+       "m": "mar_fuerte"
       },
       "pescar": {
-       "n": 10,
-       "m": "mar_tranquila"
+       "n": 1,
+       "m": "mar_fuerte"
       }
      }
     },
@@ -249,16 +249,16 @@
  ],
  "costera": {
   "zona": "Aguas costeras de Málaga",
-  "texto": "W y NW 5 a 7. Fuerte marejada. Algún aguacero.",
-  "elaborado": "2026-12-19T20:00:00",
-  "inicio": "2026-12-19T20:00:00",
-  "fin": "2026-12-20T20:00:00",
+  "texto": "W y NW 4 a 6. Marejada o fuerte marejada.",
+  "elaborado": "2026-12-20T12:00:00",
+  "inicio": "2026-12-20T12:00:00",
+  "fin": "2026-12-21T12:00:00",
   "fuerza": [
-   5,
-   7
+   4,
+   6
   ],
   "mar": [
-   3,
+   2,
    3
   ],
   "fondo": false,
