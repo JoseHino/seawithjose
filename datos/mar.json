@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-23T12:22:51Z",
+ "generado": "2026-12-23T19:58:55Z",
  "elaborado": {
   "playa": "2026-12-23T08:51:13",
-  "horas": "2026-12-23T10:33:09"
+  "horas": "2026-12-23T19:03:11"
  },
  "fuente": "Información elaborada por la Agencia Estatal de Meteorología (AEMET)",
  "dias": [
@@ -27,9 +27,39 @@
     {
      "de": 8,
      "a": 14,
-     "viento": 16,
-     "racha": 34,
-     "dir": "N",
+     "viento": 25,
+     "racha": null,
+     "dir": "NE",
+     "lluvia": null,
+     "tormenta": 0,
+     "niebla": 0,
+     "cielo": null,
+     "fondo": false,
+     "fuerza": null,
+     "aviso": false,
+     "mar": 1,
+     "agua": 17,
+     "notas": {
+      "navegar": {
+       "n": 10,
+       "m": "buen_viento"
+      },
+      "bucear": {
+       "n": 7,
+       "m": "viento"
+      },
+      "pescar": {
+       "n": 8,
+       "m": "viento"
+      }
+     }
+    },
+    {
+     "de": 14,
+     "a": 20,
+     "viento": 21,
+     "racha": 39,
+     "dir": "E",
      "lluvia": null,
      "tormenta": null,
      "niebla": 0,
@@ -45,42 +75,12 @@
        "m": "buen_viento"
       },
       "bucear": {
-       "n": 8,
+       "n": 7,
        "m": "viento"
       },
       "pescar": {
        "n": 10,
        "m": "mar_tranquila"
-      }
-     }
-    },
-    {
-     "de": 14,
-     "a": 20,
-     "viento": 21,
-     "racha": 42,
-     "dir": "E",
-     "lluvia": null,
-     "tormenta": null,
-     "niebla": 0,
-     "cielo": "despejado",
-     "fondo": false,
-     "fuerza": 6,
-     "aviso": false,
-     "mar": 3,
-     "agua": 17,
-     "notas": {
-      "navegar": {
-       "n": 1,
-       "m": "mar_fuerte"
-      },
-      "bucear": {
-       "n": 1,
-       "m": "mar_fuerte"
-      },
-      "pescar": {
-       "n": 1,
-       "m": "mar_fuerte"
       }
      }
     }
@@ -108,12 +108,12 @@
      "de": 8,
      "a": 14,
      "viento": 24,
-     "racha": 39,
+     "racha": 40,
      "dir": "NE",
      "lluvia": null,
      "tormenta": null,
      "niebla": 0,
-     "cielo": "poco_nuboso",
+     "cielo": "despejado",
      "fondo": false,
      "fuerza": 6,
      "aviso": false,
@@ -121,7 +121,7 @@
      "agua": 17,
      "notas": {
       "navegar": {
-       "n": 2,
+       "n": 1,
        "m": "mar_fuerte"
       },
       "bucear": {
@@ -145,13 +145,13 @@
      "niebla": 0,
      "cielo": "despejado",
      "fondo": false,
-     "fuerza": null,
+     "fuerza": 6,
      "aviso": false,
      "mar": 3,
      "agua": 17,
      "notas": {
       "navegar": {
-       "n": 4,
+       "n": 2,
        "m": "mar_fuerte"
       },
       "bucear": {
@@ -187,9 +187,39 @@
     {
      "de": 8,
      "a": 14,
-     "viento": 20,
-     "racha": null,
+     "viento": 14,
+     "racha": 26,
      "dir": "NE",
+     "lluvia": null,
+     "tormenta": null,
+     "niebla": 0,
+     "cielo": "despejado",
+     "fondo": false,
+     "fuerza": null,
+     "aviso": false,
+     "mar": 2,
+     "agua": 18,
+     "notas": {
+      "navegar": {
+       "n": 8,
+       "m": "marejada"
+      },
+      "bucear": {
+       "n": 5,
+       "m": "marejada"
+      },
+      "pescar": {
+       "n": 5,
+       "m": "marejada"
+      }
+     }
+    },
+    {
+     "de": 14,
+     "a": 20,
+     "viento": 15,
+     "racha": null,
+     "dir": "E",
      "lluvia": 0,
      "tormenta": 0,
      "niebla": 0,
@@ -213,48 +243,18 @@
        "m": "marejada"
       }
      }
-    },
-    {
-     "de": 14,
-     "a": 20,
-     "viento": 10,
-     "racha": null,
-     "dir": "NE",
-     "lluvia": 0,
-     "tormenta": 0,
-     "niebla": 0,
-     "cielo": "despejado",
-     "fondo": false,
-     "fuerza": null,
-     "aviso": false,
-     "mar": 2,
-     "agua": 18,
-     "notas": {
-      "navegar": {
-       "n": 6,
-       "m": "marejada"
-      },
-      "bucear": {
-       "n": 5,
-       "m": "marejada"
-      },
-      "pescar": {
-       "n": 5,
-       "m": "marejada"
-      }
-     }
     }
    ]
   }
  ],
  "costera": {
   "zona": "Aguas costeras de Málaga",
-  "texto": "NE 3 o 4 arreciando pronto a E y SE 4 a 6. Marejada aumentando a fuerte marejada en el oeste.",
-  "elaborado": "2026-12-23T12:00:00",
-  "inicio": "2026-12-23T12:00:00",
-  "fin": "2026-12-24T12:00:00",
+  "texto": "E y NE 4 a 5 aumentando a 6 en el oeste. Marejada aumentando a fuerte marejada en el extremo suroeste.",
+  "elaborado": "2026-12-23T20:00:00",
+  "inicio": "2026-12-23T20:00:00",
+  "fin": "2026-12-24T20:00:00",
   "fuerza": [
-   3,
+   4,
    6
   ],
   "mar": [
