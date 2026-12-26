@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-26T00:06:49Z",
+ "generado": "2026-12-26T11:43:50Z",
  "elaborado": {
-  "playa": "2026-12-25T23:51:17",
-  "horas": "2026-12-25T21:03:08"
+  "playa": "2026-12-26T08:51:20",
+  "horas": "2026-12-26T10:21:09"
  },
  "fuente": "Información elaborada por la Agencia Estatal de Meteorología (AEMET)",
  "dias": [
@@ -21,21 +21,21 @@
     "débil"
    ],
    "agua": 16,
-   "maxima": 21,
+   "maxima": 20,
    "uv": 2,
    "tramos": [
     {
      "de": 8,
      "a": 14,
-     "viento": 5,
-     "racha": 14,
+     "viento": 6,
+     "racha": 13,
      "dir": "NO",
      "lluvia": null,
      "tormenta": null,
      "niebla": 0,
      "cielo": "despejado",
      "fondo": false,
-     "fuerza": 4,
+     "fuerza": null,
      "aviso": false,
      "mar": 1,
      "agua": 16,
@@ -107,15 +107,15 @@
     {
      "de": 8,
      "a": 14,
-     "viento": 4,
-     "racha": 11,
-     "dir": "N",
+     "viento": 3,
+     "racha": 10,
+     "dir": "E",
      "lluvia": null,
      "tormenta": null,
      "niebla": 0,
      "cielo": "despejado",
      "fondo": false,
-     "fuerza": null,
+     "fuerza": 4,
      "aviso": false,
      "mar": 1,
      "agua": 17,
@@ -137,13 +137,13 @@
     {
      "de": 14,
      "a": 20,
-     "viento": 4,
-     "racha": 10,
+     "viento": 5,
+     "racha": 9,
      "dir": "S",
      "lluvia": null,
      "tormenta": null,
      "niebla": 0,
-     "cielo": "poco_nuboso",
+     "cielo": "despejado",
      "fondo": false,
      "fuerza": null,
      "aviso": false,
@@ -151,8 +151,8 @@
      "agua": 17,
      "notas": {
       "navegar": {
-       "n": 4,
-       "m": "sin_viento"
+       "n": 6,
+       "m": "poco_viento"
       },
       "bucear": {
        "n": 9,
@@ -187,7 +187,7 @@
     {
      "de": 8,
      "a": 14,
-     "viento": 20,
+     "viento": 15,
      "racha": null,
      "dir": "E",
      "lluvia": 0,
@@ -217,13 +217,13 @@
     {
      "de": 14,
      "a": 20,
-     "viento": 20,
+     "viento": 15,
      "racha": null,
      "dir": "E",
-     "lluvia": 50,
+     "lluvia": 0,
      "tormenta": 0,
      "niebla": 0,
-     "cielo": "lluvia_escasa",
+     "cielo": "nuboso",
      "fondo": false,
      "fuerza": null,
      "aviso": false,
@@ -231,7 +231,7 @@
      "agua": 17,
      "notas": {
       "navegar": {
-       "n": 7,
+       "n": 8,
        "m": "marejada"
       },
       "bucear": {
@@ -239,7 +239,7 @@
        "m": "marejada"
       },
       "pescar": {
-       "n": 4,
+       "n": 5,
        "m": "marejada"
       }
      }
@@ -249,12 +249,12 @@
  ],
  "costera": {
   "zona": "Aguas costeras de Málaga",
-  "texto": "Variable 1 a 3 arreciando a SW 3 a 4 a mediodía. Rizada a marejadilla.",
-  "elaborado": "2026-12-25T20:00:00",
-  "inicio": "2026-12-25T20:00:00",
-  "fin": "2026-12-26T20:00:00",
+  "texto": "W o SW 3 a 4 temporalmente variable durante la noche. Rizada a marejadilla. Temporalmente regular.",
+  "elaborado": "2026-12-26T12:00:00",
+  "inicio": "2026-12-26T12:00:00",
+  "fin": "2026-12-27T12:00:00",
   "fuerza": [
-   1,
+   3,
    4
   ],
   "mar": [
