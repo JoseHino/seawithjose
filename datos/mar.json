@@ -1,91 +1,11 @@
 {
- "generado": "2026-12-25T19:53:57Z",
+ "generado": "2026-12-26T00:06:49Z",
  "elaborado": {
-  "playa": "2026-12-25T08:51:21",
-  "horas": "2026-12-25T19:13:10"
+  "playa": "2026-12-25T23:51:17",
+  "horas": "2026-12-25T21:03:08"
  },
  "fuente": "Información elaborada por la Agencia Estatal de Meteorología (AEMET)",
  "dias": [
-  {
-   "fecha": "2026-12-25",
-   "cielo": [
-    "despejado",
-    "despejado"
-   ],
-   "viento": [
-    "flojo",
-    "flojo"
-   ],
-   "oleaje": [
-    "moderado",
-    "moderado"
-   ],
-   "agua": 18,
-   "maxima": 19,
-   "uv": 2,
-   "tramos": [
-    {
-     "de": 8,
-     "a": 14,
-     "viento": 10,
-     "racha": null,
-     "dir": "SE",
-     "lluvia": null,
-     "tormenta": 0,
-     "niebla": 0,
-     "cielo": null,
-     "fondo": false,
-     "fuerza": null,
-     "aviso": false,
-     "mar": 2,
-     "agua": 18,
-     "notas": {
-      "navegar": {
-       "n": 6,
-       "m": "marejada"
-      },
-      "bucear": {
-       "n": 5,
-       "m": "marejada"
-      },
-      "pescar": {
-       "n": 5,
-       "m": "marejada"
-      }
-     }
-    },
-    {
-     "de": 14,
-     "a": 20,
-     "viento": 10,
-     "racha": 18,
-     "dir": "SE",
-     "lluvia": null,
-     "tormenta": null,
-     "niebla": 0,
-     "cielo": "nubes_altas",
-     "fondo": false,
-     "fuerza": null,
-     "aviso": false,
-     "mar": 2,
-     "agua": 18,
-     "notas": {
-      "navegar": {
-       "n": 6,
-       "m": "marejada"
-      },
-      "bucear": {
-       "n": 5,
-       "m": "marejada"
-      },
-      "pescar": {
-       "n": 5,
-       "m": "marejada"
-      }
-     }
-    }
-   ]
-  },
   {
    "fecha": "2026-12-26",
    "cielo": [
@@ -107,13 +27,13 @@
     {
      "de": 8,
      "a": 14,
-     "viento": 6,
-     "racha": 15,
+     "viento": 5,
+     "racha": 14,
      "dir": "NO",
      "lluvia": null,
      "tormenta": null,
      "niebla": 0,
-     "cielo": "poco_nuboso",
+     "cielo": "despejado",
      "fondo": false,
      "fuerza": 4,
      "aviso": false,
@@ -138,7 +58,7 @@
      "de": 14,
      "a": 20,
      "viento": 6,
-     "racha": 15,
+     "racha": 14,
      "dir": "SO",
      "lluvia": null,
      "tormenta": null,
@@ -169,7 +89,7 @@
   {
    "fecha": "2026-12-27",
    "cielo": [
-    "nuboso",
+    "despejado",
     "nuboso"
    ],
    "viento": [
@@ -180,7 +100,7 @@
     "débil",
     "débil"
    ],
-   "agua": 16,
+   "agua": 17,
    "maxima": 21,
    "uv": 2,
    "tramos": [
@@ -188,8 +108,8 @@
      "de": 8,
      "a": 14,
      "viento": 4,
-     "racha": 9,
-     "dir": "NE",
+     "racha": 11,
+     "dir": "N",
      "lluvia": null,
      "tormenta": null,
      "niebla": 0,
@@ -198,7 +118,7 @@
      "fuerza": null,
      "aviso": false,
      "mar": 1,
-     "agua": 16,
+     "agua": 17,
      "notas": {
       "navegar": {
        "n": 4,
@@ -217,18 +137,18 @@
     {
      "de": 14,
      "a": 20,
-     "viento": 0,
-     "racha": null,
-     "dir": "C",
-     "lluvia": 0,
-     "tormenta": 0,
+     "viento": 4,
+     "racha": 10,
+     "dir": "S",
+     "lluvia": null,
+     "tormenta": null,
      "niebla": 0,
      "cielo": "poco_nuboso",
      "fondo": false,
      "fuerza": null,
      "aviso": false,
      "mar": 1,
-     "agua": 16,
+     "agua": 17,
      "notas": {
       "navegar": {
        "n": 4,
@@ -241,6 +161,86 @@
       "pescar": {
        "n": 10,
        "m": "mar_tranquila"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-28",
+   "cielo": [
+    "nuboso",
+    "muy nuboso"
+   ],
+   "viento": [
+    "flojo",
+    "flojo"
+   ],
+   "oleaje": [
+    "moderado",
+    "moderado"
+   ],
+   "agua": 17,
+   "maxima": 18,
+   "uv": 2,
+   "tramos": [
+    {
+     "de": 8,
+     "a": 14,
+     "viento": 20,
+     "racha": null,
+     "dir": "E",
+     "lluvia": 0,
+     "tormenta": 0,
+     "niebla": 0,
+     "cielo": "nuboso",
+     "fondo": false,
+     "fuerza": null,
+     "aviso": false,
+     "mar": 2,
+     "agua": 17,
+     "notas": {
+      "navegar": {
+       "n": 8,
+       "m": "marejada"
+      },
+      "bucear": {
+       "n": 4,
+       "m": "marejada"
+      },
+      "pescar": {
+       "n": 5,
+       "m": "marejada"
+      }
+     }
+    },
+    {
+     "de": 14,
+     "a": 20,
+     "viento": 20,
+     "racha": null,
+     "dir": "E",
+     "lluvia": 50,
+     "tormenta": 0,
+     "niebla": 0,
+     "cielo": "lluvia_escasa",
+     "fondo": false,
+     "fuerza": null,
+     "aviso": false,
+     "mar": 2,
+     "agua": 17,
+     "notas": {
+      "navegar": {
+       "n": 7,
+       "m": "marejada"
+      },
+      "bucear": {
+       "n": 4,
+       "m": "marejada"
+      },
+      "pescar": {
+       "n": 4,
+       "m": "marejada"
       }
      }
     }
