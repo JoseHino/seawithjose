@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-26T23:42:35Z",
+ "generado": "2026-12-27T11:50:54Z",
  "elaborado": {
-  "playa": "2026-12-26T08:51:20",
-  "horas": "2026-12-26T21:03:08"
+  "playa": "2026-12-27T08:51:20",
+  "horas": "2026-12-27T09:59:08"
  },
  "fuente": "Información elaborada por la Agencia Estatal de Meteorología (AEMET)",
  "dias": [
@@ -27,15 +27,15 @@
     {
      "de": 8,
      "a": 14,
-     "viento": 3,
+     "viento": 4,
      "racha": 10,
-     "dir": "O",
+     "dir": "E",
      "lluvia": null,
      "tormenta": null,
      "niebla": 0,
      "cielo": "despejado",
      "fondo": false,
-     "fuerza": 3,
+     "fuerza": null,
      "aviso": false,
      "mar": 1,
      "agua": 17,
@@ -59,28 +59,28 @@
      "a": 20,
      "viento": 6,
      "racha": 15,
-     "dir": "S",
+     "dir": "SE",
      "lluvia": null,
      "tormenta": null,
      "niebla": 0,
      "cielo": "despejado",
      "fondo": false,
-     "fuerza": 3,
+     "fuerza": 5,
      "aviso": false,
-     "mar": 1,
+     "mar": 2,
      "agua": 17,
      "notas": {
       "navegar": {
-       "n": 6,
+       "n": 4,
        "m": "poco_viento"
       },
       "bucear": {
-       "n": 9,
-       "m": "mar_tranquila"
+       "n": 5,
+       "m": "marejada"
       },
       "pescar": {
-       "n": 10,
-       "m": "mar_tranquila"
+       "n": 5,
+       "m": "marejada"
       }
      }
     }
@@ -89,8 +89,8 @@
   {
    "fecha": "2026-12-28",
    "cielo": [
-    "nuboso",
-    "muy nuboso"
+    "despejado",
+    "nuboso"
    ],
    "viento": [
     "flojo",
@@ -108,10 +108,90 @@
      "de": 8,
      "a": 14,
      "viento": 18,
-     "racha": 33,
+     "racha": 31,
      "dir": "NE",
      "lluvia": null,
      "tormenta": null,
+     "niebla": 0,
+     "cielo": "cubierto",
+     "fondo": false,
+     "fuerza": 5,
+     "aviso": false,
+     "mar": 2,
+     "agua": 17,
+     "notas": {
+      "navegar": {
+       "n": 8,
+       "m": "marejada"
+      },
+      "bucear": {
+       "n": 4,
+       "m": "marejada"
+      },
+      "pescar": {
+       "n": 5,
+       "m": "marejada"
+      }
+     }
+    },
+    {
+     "de": 14,
+     "a": 20,
+     "viento": 16,
+     "racha": 30,
+     "dir": "E",
+     "lluvia": null,
+     "tormenta": null,
+     "niebla": 0,
+     "cielo": "nubes_altas",
+     "fondo": false,
+     "fuerza": null,
+     "aviso": false,
+     "mar": 2,
+     "agua": 17,
+     "notas": {
+      "navegar": {
+       "n": 8,
+       "m": "marejada"
+      },
+      "bucear": {
+       "n": 4,
+       "m": "marejada"
+      },
+      "pescar": {
+       "n": 5,
+       "m": "marejada"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-29",
+   "cielo": [
+    "muy nuboso",
+    "muy nuboso"
+   ],
+   "viento": [
+    "flojo",
+    "flojo"
+   ],
+   "oleaje": [
+    "moderado",
+    "moderado"
+   ],
+   "agua": 17,
+   "maxima": 18,
+   "uv": 1,
+   "tramos": [
+    {
+     "de": 8,
+     "a": 14,
+     "viento": 15,
+     "racha": null,
+     "dir": "NE",
+     "lluvia": 0,
+     "tormenta": 0,
      "niebla": 0,
      "cielo": "cubierto",
      "fondo": false,
@@ -137,13 +217,13 @@
     {
      "de": 14,
      "a": 20,
-     "viento": 19,
-     "racha": 32,
+     "viento": 10,
+     "racha": null,
      "dir": "E",
-     "lluvia": null,
-     "tormenta": null,
+     "lluvia": 0,
+     "tormenta": 0,
      "niebla": 0,
-     "cielo": "nuboso",
+     "cielo": "nubes_altas",
      "fondo": false,
      "fuerza": null,
      "aviso": false,
@@ -151,11 +231,11 @@
      "agua": 17,
      "notas": {
       "navegar": {
-       "n": 8,
+       "n": 6,
        "m": "marejada"
       },
       "bucear": {
-       "n": 4,
+       "n": 5,
        "m": "marejada"
       },
       "pescar": {
@@ -169,17 +249,17 @@
  ],
  "costera": {
   "zona": "Aguas costeras de Málaga",
-  "texto": "W o SW 2 a 3 temporalmente variable de madrugada y por la tarde. Rizada a marejadilla.",
-  "elaborado": "2026-12-26T20:00:00",
-  "inicio": "2026-12-26T20:00:00",
-  "fin": "2026-12-27T20:00:00",
+  "texto": "E 2 a 3, salvo W 3 a 5 en el oeste al inicio, arreciando a E 3 a 5 desde la madrugada. Marejadilla o marejada. Temporalmente regular.",
+  "elaborado": "2026-12-27T12:00:00",
+  "inicio": "2026-12-27T12:00:00",
+  "fin": "2026-12-28T12:00:00",
   "fuerza": [
    2,
-   3
+   5
   ],
   "mar": [
-   0,
-   1
+   1,
+   2
   ],
   "fondo": false,
   "fondo_m": null,
