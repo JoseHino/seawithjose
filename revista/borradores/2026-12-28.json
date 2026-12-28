@@ -1,0 +1,938 @@
+{
+ "numero": "2026-12-28",
+ "version": 1,
+ "estado": "pendiente",
+ "mar": {
+  "desde": "2026-12-21",
+  "hasta": "2026-12-27",
+  "agua": 15.9,
+  "agua_min": 15.0,
+  "agua_max": 16.9,
+  "ola_max": 1.3,
+  "agua_dif": 0.0,
+  "racha_max": 46,
+  "agua_hoy": 17,
+  "luna": [
+   [
+    "2027-01-01",
+    "menguante"
+   ],
+   [
+    "2027-01-08",
+    "nueva"
+   ]
+  ],
+  "tiempo": {
+   "desde": "2026-12-21",
+   "hasta": "2026-12-27",
+   "dias_con_datos": 7,
+   "tmax": 21.5,
+   "tmax_dia": "2026-12-22",
+   "tmin": 9.7,
+   "tmin_dia": "2026-12-26",
+   "lluvia_total": 0.0,
+   "dias_lluvia": 0,
+   "racha_max": 65,
+   "racha_dia": "2026-12-22",
+   "racha_dir": "O",
+   "viento_medio": 13,
+   "dir_dominante": "O",
+   "dias_levante": 2,
+   "dias_poniente": 3
+  },
+  "prevision": [
+   {
+    "fecha": "2026-12-28",
+    "cielo": "Cubierto",
+    "tmax": 18,
+    "tmin": 12,
+    "lluvia": 0,
+    "viento": 20,
+    "viento_dir": "E",
+    "racha": 30
+   },
+   {
+    "fecha": "2026-12-29",
+    "cielo": "Nubes altas",
+    "tmax": 19,
+    "tmin": 12,
+    "lluvia": 0,
+    "viento": 15,
+    "viento_dir": "E",
+    "racha": null
+   },
+   {
+    "fecha": "2026-12-30",
+    "cielo": "Intervalos nubosos",
+    "tmax": 19,
+    "tmin": 11,
+    "lluvia": 10,
+    "viento": 10,
+    "viento_dir": "SO",
+    "racha": null
+   },
+   {
+    "fecha": "2026-12-31",
+    "cielo": "Poco nuboso",
+    "tmax": 19,
+    "tmin": 9,
+    "lluvia": 0,
+    "viento": 5,
+    "viento_dir": "S",
+    "racha": null
+   },
+   {
+    "fecha": "2027-01-01",
+    "cielo": "Poco nuboso",
+    "tmax": 17,
+    "tmin": 8,
+    "lluvia": 5,
+    "viento": 10,
+    "viento_dir": "SO",
+    "racha": null
+   },
+   {
+    "fecha": "2027-01-02",
+    "cielo": "Intervalos nubosos",
+    "tmax": 19,
+    "tmin": 8,
+    "lluvia": 45,
+    "viento": 5,
+    "viento_dir": "O",
+    "racha": null
+   },
+   {
+    "fecha": "2027-01-03",
+    "cielo": "Muy nuboso con lluvia escasa",
+    "tmax": 20,
+    "tmin": 14,
+    "lluvia": 55,
+    "viento": 10,
+    "viento_dir": "SO",
+    "racha": null
+   }
+  ],
+  "analisis": {
+   "pares_historicos": 1351,
+   "desde_historico": "2022-11-23",
+   "por_sector": {
+    "NE": {
+     "media": 0.19,
+     "n": 34
+    },
+    "E": {
+     "media": 0.12,
+     "n": 137
+    },
+    "SE": {
+     "media": 0.07,
+     "n": 22
+    },
+    "S": {
+     "media": -0.03,
+     "n": 7
+    },
+    "SO": {
+     "media": -0.24,
+     "n": 174
+    },
+    "O": {
+     "media": -0.2,
+     "n": 32
+    }
+   },
+   "tramos": {
+    "poniente": {
+     "flojo (<10 km/h)": {
+      "media": -0.02,
+      "n": 197
+     },
+     "moderado (10-20 km/h)": {
+      "media": -0.16,
+      "n": 216
+     },
+     "fuerte (>20 km/h)": {
+      "media": -0.23,
+      "n": 125
+     }
+    },
+    "levante": {
+     "flojo (<10 km/h)": {
+      "media": 0.07,
+      "n": 225
+     },
+     "moderado (10-20 km/h)": {
+      "media": 0.12,
+      "n": 241
+     },
+     "fuerte (>20 km/h)": {
+      "media": 0.19,
+      "n": 88
+     }
+    }
+   },
+   "quincena": [
+    {
+     "fecha": "2026-12-21",
+     "agua": 15.4,
+     "viento": 7,
+     "dir": "O"
+    },
+    {
+     "fecha": "2026-12-22",
+     "agua": 15.3,
+     "viento": 27,
+     "dir": "O"
+    },
+    {
+     "fecha": "2026-12-23",
+     "agua": 15.2,
+     "viento": 18,
+     "dir": "NE"
+    },
+    {
+     "fecha": "2026-12-24",
+     "agua": 15.7,
+     "viento": 19,
+     "dir": "E"
+    },
+    {
+     "fecha": "2026-12-25",
+     "agua": 16.5,
+     "viento": 10,
+     "dir": "N"
+    },
+    {
+     "fecha": "2026-12-26",
+     "agua": 16.7,
+     "viento": 7,
+     "dir": "NO"
+    },
+    {
+     "fecha": "2026-12-27",
+     "agua": 16.7,
+     "viento": 6,
+     "dir": "N"
+    }
+   ],
+   "mayor_bajada_2_dias": null,
+   "mayor_subida_2_dias": {
+    "desde": "2026-12-23",
+    "hasta": "2026-12-25",
+    "cambio": 1.3,
+    "vientos": [
+     [
+      "NE",
+      18
+     ],
+     [
+      "E",
+      19
+     ]
+    ]
+   },
+   "agua_inicio": 15.4,
+   "agua_fin": 16.7,
+   "cambio_quincena": 1.3,
+   "cambio_normal": -0.7,
+   "anios_normal": 3
+  },
+  "hechos": "Histórico: 1351 días desde 2022-11-23 con viento de AEMET (Marbella Puerto) y temperatura del agua de Copernicus Marine.\nCambio medio del agua al día siguiente con viento medio ≥ 15 km/h, por dirección: NE +0.19 °C (34 días); E +0.12 °C (137 días); SE +0.07 °C (22 días); S -0.03 °C (7 días); SO -0.24 °C (174 días); O -0.2 °C (32 días)\nCon poniente: flojo (<10 km/h) -0.02 °C (197 días); moderado (10-20 km/h) -0.16 °C (216 días); fuerte (>20 km/h) -0.23 °C (125 días)\nCon levante: flojo (<10 km/h) +0.07 °C (225 días); moderado (10-20 km/h) +0.12 °C (241 días); fuerte (>20 km/h) +0.19 °C (88 días)\nLos días del periodo, uno a uno (fecha: agua °C · viento medio km/h · dirección): 12-21: 15.4 · 7 · O; 12-22: 15.3 · 27 · O; 12-23: 15.2 · 18 · NE; 12-24: 15.7 · 19 · E; 12-25: 16.5 · 10 · N; 12-26: 16.7 · 7 · NO; 12-27: 16.7 · 6 · N\nEl agua pasó de 15.4 a 16.7 °C en el periodo (+1.3 °C); en las mismas fechas de los 3 años anteriores cambió de media -0.7 °C (lo normal por la época)\nMayor subida en 2 días: +1.3 °C del 2026-12-23 al 2026-12-25, con viento NE 18 km/h, E 19 km/h\nTiempo del periodo (AEMET Marbella Puerto): {\"desde\": \"2026-12-21\", \"hasta\": \"2026-12-27\", \"dias_con_datos\": 7, \"tmax\": 21.5, \"tmax_dia\": \"2026-12-22\", \"tmin\": 9.7, \"tmin_dia\": \"2026-12-26\", \"lluvia_total\": 0.0, \"dias_lluvia\": 0, \"racha_max\": 65, \"racha_dia\": \"2026-12-22\", \"racha_dir\": \"O\", \"viento_medio\": 13, \"dir_dominante\": \"O\", \"dias_levante\": 2, \"dias_poniente\": 3}\nPrevisión AEMET Marbella próximos días: [{\"fecha\": \"2026-12-28\", \"cielo\": \"Cubierto\", \"tmax\": 18, \"tmin\": 12, \"lluvia\": 0, \"viento\": 20, \"viento_dir\": \"E\", \"racha\": 30}, {\"fecha\": \"2026-12-29\", \"cielo\": \"Nubes altas\", \"tmax\": 19, \"tmin\": 12, \"lluvia\": 0, \"viento\": 15, \"viento_dir\": \"E\", \"racha\": null}, {\"fecha\": \"2026-12-30\", \"cielo\": \"Intervalos nubosos\", \"tmax\": 19, \"tmin\": 11, \"lluvia\": 10, \"viento\": 10, \"viento_dir\": \"SO\", \"racha\": null}, {\"fecha\": \"2026-12-31\", \"cielo\": \"Poco nuboso\", \"tmax\": 19, \"tmin\": 9, \"lluvia\": 0, \"viento\": 5, \"viento_dir\": \"S\", \"racha\": null}, {\"fecha\": \"2027-01-01\", \"cielo\": \"Poco nuboso\", \"tmax\": 17, \"tmin\": 8, \"lluvia\": 5, \"viento\": 10, \"viento_dir\": \"SO\", \"racha\": null}, {\"fecha\": \"2027-01-02\", \"cielo\": \"Intervalos nubosos\", \"tmax\": 19, \"tmin\": 8, \"lluvia\": 45, \"viento\": 5, \"viento_dir\": \"O\", \"racha\": null}, {\"fecha\": \"2027-01-03\", \"cielo\": \"Muy nuboso con lluvia escasa\", \"tmax\": 20, \"tmin\": 14, \"lluvia\": 55, \"viento\": 10, \"viento_dir\": \"SO\", \"racha\": null}]",
+  "plan": [
+   {
+    "fecha": "2026-12-28",
+    "viento": 11,
+    "viento_max": 16,
+    "racha": 31,
+    "dir": "E",
+    "ola": 0.7,
+    "lluvia": 3,
+    "mm": 0.0,
+    "temp_max": 17,
+    "agua": 17.4,
+    "notas": {
+     "vela": 2,
+     "fondo": 1,
+     "currican": 1
+    },
+    "motivos": {
+     "vela": [],
+     "fondo": [
+      "rachas fuertes",
+      "mar movida"
+     ],
+     "currican": [
+      "rachas fuertes"
+     ]
+    },
+    "actividad_peces": 3,
+    "horas_pesca": [
+     {
+      "tipo": "mayor",
+      "desde": "16:37",
+      "hasta": "18:37",
+      "centro": "17:37",
+      "alba_ocaso": true
+     },
+     {
+      "tipo": "menor",
+      "desde": "11:17",
+      "hasta": "12:17",
+      "centro": "11:47",
+      "alba_ocaso": false
+     }
+    ],
+    "amanecer": "08:30",
+    "ocaso": "18:12",
+    "periodos": [
+     {
+      "tipo": "mayor",
+      "desde": "04:13",
+      "hasta": "06:13",
+      "centro": "05:13",
+      "alba_ocaso": false
+     },
+     {
+      "tipo": "menor",
+      "desde": "11:17",
+      "hasta": "12:17",
+      "centro": "11:47",
+      "alba_ocaso": false
+     },
+     {
+      "tipo": "mayor",
+      "desde": "16:37",
+      "hasta": "18:37",
+      "centro": "17:37",
+      "alba_ocaso": true
+     },
+     {
+      "tipo": "menor",
+      "desde": "23:07",
+      "hasta": "00:07",
+      "centro": "23:37",
+      "alba_ocaso": false
+     }
+    ],
+    "mareas": [
+     {
+      "tipo": "pleamar",
+      "momento": "2026-12-28T06:08",
+      "altura": -0.24
+     },
+     {
+      "tipo": "bajamar",
+      "momento": "2026-12-28T12:04",
+      "altura": -0.83
+     },
+     {
+      "tipo": "pleamar",
+      "momento": "2026-12-28T18:21",
+      "altura": -0.26
+     }
+    ],
+    "carrera_cm": 59
+   },
+   {
+    "fecha": "2026-12-29",
+    "viento": 6,
+    "viento_max": 8,
+    "racha": 17,
+    "dir": "SE",
+    "ola": 0.5,
+    "lluvia": 0,
+    "mm": 0.0,
+    "temp_max": 16,
+    "agua": 17.3,
+    "notas": {
+     "vela": 1,
+     "fondo": 2,
+     "currican": 2
+    },
+    "motivos": {
+     "vela": [
+      "poco viento"
+     ],
+     "fondo": [],
+     "currican": []
+    },
+    "actividad_peces": 3,
+    "horas_pesca": [
+     {
+      "tipo": "menor",
+      "desde": "11:44",
+      "hasta": "12:44",
+      "centro": "12:14",
+      "alba_ocaso": false
+     }
+    ],
+    "amanecer": "08:30",
+    "ocaso": "18:12",
+    "periodos": [
+     {
+      "tipo": "mayor",
+      "desde": "05:01",
+      "hasta": "07:01",
+      "centro": "06:01",
+      "alba_ocaso": false
+     },
+     {
+      "tipo": "menor",
+      "desde": "11:44",
+      "hasta": "12:44",
+      "centro": "12:14",
+      "alba_ocaso": false
+     },
+     {
+      "tipo": "mayor",
+      "desde": "17:24",
+      "hasta": "19:24",
+      "centro": "18:24",
+      "alba_ocaso": true
+     }
+    ],
+    "mareas": [
+     {
+      "tipo": "bajamar",
+      "momento": "2026-12-29T00:21",
+      "altura": -0.84
+     },
+     {
+      "tipo": "pleamar",
+      "momento": "2026-12-29T07:04",
+      "altura": -0.27
+     },
+     {
+      "tipo": "bajamar",
+      "momento": "2026-12-29T12:42",
+      "altura": -0.76
+     },
+     {
+      "tipo": "pleamar",
+      "momento": "2026-12-29T19:12",
+      "altura": -0.28
+     }
+    ],
+    "carrera_cm": 57
+   },
+   {
+    "fecha": "2026-12-30",
+    "viento": 7,
+    "viento_max": 11,
+    "racha": 20,
+    "dir": "S",
+    "ola": 0.4,
+    "lluvia": 10,
+    "mm": 0.0,
+    "temp_max": 17,
+    "agua": 17.2,
+    "notas": {
+     "vela": 1,
+     "fondo": 2,
+     "currican": 3
+    },
+    "motivos": {
+     "vela": [
+      "poco viento"
+     ],
+     "fondo": [],
+     "currican": []
+    },
+    "actividad_peces": 2,
+    "horas_pesca": [
+     {
+      "tipo": "menor",
+      "desde": "12:10",
+      "hasta": "13:10",
+      "centro": "12:40",
+      "alba_ocaso": false
+     }
+    ],
+    "amanecer": "08:31",
+    "ocaso": "18:13",
+    "periodos": [
+     {
+      "tipo": "menor",
+      "desde": "00:12",
+      "hasta": "01:12",
+      "centro": "00:42",
+      "alba_ocaso": false
+     },
+     {
+      "tipo": "mayor",
+      "desde": "05:46",
+      "hasta": "07:46",
+      "centro": "06:46",
+      "alba_ocaso": false
+     },
+     {
+      "tipo": "menor",
+      "desde": "12:10",
+      "hasta": "13:10",
+      "centro": "12:40",
+      "alba_ocaso": false
+     },
+     {
+      "tipo": "mayor",
+      "desde": "18:08",
+      "hasta": "20:08",
+      "centro": "19:08",
+      "alba_ocaso": true
+     }
+    ],
+    "mareas": [
+     {
+      "tipo": "bajamar",
+      "momento": "2026-12-30T01:15",
+      "altura": -0.76
+     },
+     {
+      "tipo": "pleamar",
+      "momento": "2026-12-30T07:50",
+      "altura": -0.28
+     },
+     {
+      "tipo": "bajamar",
+      "momento": "2026-12-30T13:42",
+      "altura": -0.7
+     },
+     {
+      "tipo": "pleamar",
+      "momento": "2026-12-30T20:20",
+      "altura": -0.3
+     }
+    ],
+    "carrera_cm": 48
+   },
+   {
+    "fecha": "2026-12-31",
+    "viento": 6,
+    "viento_max": 9,
+    "racha": 16,
+    "dir": "NO",
+    "ola": 0.5,
+    "lluvia": 15,
+    "mm": 0.0,
+    "temp_max": 18,
+    "agua": 16.9,
+    "notas": {
+     "vela": 1,
+     "fondo": 2,
+     "currican": 2
+    },
+    "motivos": {
+     "vela": [
+      "poco viento"
+     ],
+     "fondo": [],
+     "currican": []
+    },
+    "actividad_peces": 1,
+    "horas_pesca": [
+     {
+      "tipo": "menor",
+      "desde": "12:36",
+      "hasta": "13:36",
+      "centro": "13:06",
+      "alba_ocaso": false
+     }
+    ],
+    "amanecer": "08:31",
+    "ocaso": "18:14",
+    "periodos": [
+     {
+      "tipo": "menor",
+      "desde": "01:16",
+      "hasta": "02:16",
+      "centro": "01:46",
+      "alba_ocaso": false
+     },
+     {
+      "tipo": "mayor",
+      "desde": "06:30",
+      "hasta": "08:30",
+      "centro": "07:30",
+      "alba_ocaso": false
+     },
+     {
+      "tipo": "menor",
+      "desde": "12:36",
+      "hasta": "13:36",
+      "centro": "13:06",
+      "alba_ocaso": false
+     },
+     {
+      "tipo": "mayor",
+      "desde": "18:53",
+      "hasta": "20:53",
+      "centro": "19:53",
+      "alba_ocaso": false
+     }
+    ],
+    "mareas": [
+     {
+      "tipo": "bajamar",
+      "momento": "2026-12-31T02:00",
+      "altura": -0.67
+     },
+     {
+      "tipo": "pleamar",
+      "momento": "2026-12-31T08:50",
+      "altura": -0.3
+     },
+     {
+      "tipo": "bajamar",
+      "momento": "2026-12-31T14:30",
+      "altura": -0.67
+     },
+     {
+      "tipo": "pleamar",
+      "momento": "2026-12-31T21:20",
+      "altura": -0.38
+     }
+    ],
+    "carrera_cm": 37
+   },
+   {
+    "fecha": "2027-01-01",
+    "viento": 6,
+    "viento_max": 9,
+    "racha": 19,
+    "dir": "S",
+    "ola": 0.4,
+    "lluvia": 5,
+    "mm": 0.0,
+    "temp_max": 16,
+    "agua": 16.7,
+    "notas": {
+     "vela": 1,
+     "fondo": 2,
+     "currican": 3
+    },
+    "motivos": {
+     "vela": [
+      "poco viento"
+     ],
+     "fondo": [],
+     "currican": []
+    },
+    "actividad_peces": 2,
+    "horas_pesca": [
+     {
+      "tipo": "menor",
+      "desde": "13:04",
+      "hasta": "14:04",
+      "centro": "13:34",
+      "alba_ocaso": false
+     }
+    ],
+    "amanecer": "08:31",
+    "ocaso": "18:15",
+    "periodos": [
+     {
+      "tipo": "menor",
+      "desde": "02:19",
+      "hasta": "03:19",
+      "centro": "02:49",
+      "alba_ocaso": false
+     },
+     {
+      "tipo": "mayor",
+      "desde": "07:15",
+      "hasta": "09:15",
+      "centro": "08:15",
+      "alba_ocaso": true
+     },
+     {
+      "tipo": "menor",
+      "desde": "13:04",
+      "hasta": "14:04",
+      "centro": "13:34",
+      "alba_ocaso": false
+     },
+     {
+      "tipo": "mayor",
+      "desde": "19:38",
+      "hasta": "21:38",
+      "centro": "20:38",
+      "alba_ocaso": false
+     }
+    ],
+    "mareas": [
+     {
+      "tipo": "bajamar",
+      "momento": "2027-01-01T03:00",
+      "altura": -0.69
+     },
+     {
+      "tipo": "pleamar",
+      "momento": "2027-01-01T10:00",
+      "altura": -0.37
+     },
+     {
+      "tipo": "bajamar",
+      "momento": "2027-01-01T16:00",
+      "altura": -0.7
+     },
+     {
+      "tipo": "pleamar",
+      "momento": "2027-01-01T22:42",
+      "altura": -0.42
+     }
+    ],
+    "carrera_cm": 33
+   },
+   {
+    "fecha": "2027-01-02",
+    "viento": 8,
+    "viento_max": 13,
+    "racha": 25,
+    "dir": "O",
+    "ola": 0.7,
+    "lluvia": 45,
+    "mm": 0.0,
+    "temp_max": 18,
+    "agua": 16.6,
+    "notas": {
+     "vela": 1,
+     "fondo": 1,
+     "currican": 1
+    },
+    "motivos": {
+     "vela": [
+      "probable lluvia"
+     ],
+     "fondo": [
+      "mar movida",
+      "probable lluvia"
+     ],
+     "currican": [
+      "probable lluvia"
+     ]
+    },
+    "actividad_peces": 3,
+    "horas_pesca": [
+     {
+      "tipo": "mayor",
+      "desde": "08:01",
+      "hasta": "10:01",
+      "centro": "09:01",
+      "alba_ocaso": true
+     },
+     {
+      "tipo": "menor",
+      "desde": "13:35",
+      "hasta": "14:35",
+      "centro": "14:05",
+      "alba_ocaso": false
+     }
+    ],
+    "amanecer": "08:31",
+    "ocaso": "18:15",
+    "periodos": [
+     {
+      "tipo": "menor",
+      "desde": "03:21",
+      "hasta": "04:21",
+      "centro": "03:51",
+      "alba_ocaso": false
+     },
+     {
+      "tipo": "mayor",
+      "desde": "08:01",
+      "hasta": "10:01",
+      "centro": "09:01",
+      "alba_ocaso": true
+     },
+     {
+      "tipo": "menor",
+      "desde": "13:35",
+      "hasta": "14:35",
+      "centro": "14:05",
+      "alba_ocaso": false
+     },
+     {
+      "tipo": "mayor",
+      "desde": "20:25",
+      "hasta": "22:25",
+      "centro": "21:25",
+      "alba_ocaso": false
+     }
+    ],
+    "mareas": [
+     {
+      "tipo": "bajamar",
+      "momento": "2027-01-02T04:30",
+      "altura": -0.68
+     },
+     {
+      "tipo": "pleamar",
+      "momento": "2027-01-02T11:10",
+      "altura": -0.38
+     },
+     {
+      "tipo": "bajamar",
+      "momento": "2027-01-02T17:30",
+      "altura": -0.72
+     },
+     {
+      "tipo": "pleamar",
+      "momento": "2027-01-02T23:42",
+      "altura": -0.43
+     }
+    ],
+    "carrera_cm": 34
+   },
+   {
+    "fecha": "2027-01-03",
+    "viento": 18,
+    "viento_max": 22,
+    "racha": 41,
+    "dir": "SO",
+    "ola": 0.7,
+    "lluvia": 55,
+    "mm": 0.3,
+    "temp_max": 18,
+    "agua": 16.4,
+    "notas": {
+     "vela": 1,
+     "fondo": 0,
+     "currican": 0
+    },
+    "motivos": {
+     "vela": [
+      "rachas fuertes",
+      "probable lluvia"
+     ],
+     "fondo": [
+      "rachas fuertes"
+     ],
+     "currican": [
+      "rachas fuertes"
+     ]
+    },
+    "actividad_peces": 2,
+    "horas_pesca": [
+     {
+      "tipo": "mayor",
+      "desde": "08:49",
+      "hasta": "10:49",
+      "centro": "09:49",
+      "alba_ocaso": false
+     },
+     {
+      "tipo": "menor",
+      "desde": "14:10",
+      "hasta": "15:10",
+      "centro": "14:40",
+      "alba_ocaso": false
+     }
+    ],
+    "amanecer": "08:31",
+    "ocaso": "18:16",
+    "periodos": [
+     {
+      "tipo": "menor",
+      "desde": "04:23",
+      "hasta": "05:23",
+      "centro": "04:53",
+      "alba_ocaso": false
+     },
+     {
+      "tipo": "mayor",
+      "desde": "08:49",
+      "hasta": "10:49",
+      "centro": "09:49",
+      "alba_ocaso": false
+     },
+     {
+      "tipo": "menor",
+      "desde": "14:10",
+      "hasta": "15:10",
+      "centro": "14:40",
+      "alba_ocaso": false
+     },
+     {
+      "tipo": "mayor",
+      "desde": "21:13",
+      "hasta": "23:13",
+      "centro": "22:13",
+      "alba_ocaso": false
+     }
+    ],
+    "mareas": [
+     {
+      "tipo": "bajamar",
+      "momento": "2027-01-03T05:10",
+      "altura": -0.67
+     },
+     {
+      "tipo": "pleamar",
+      "momento": "2027-01-03T12:10",
+      "altura": -0.35
+     },
+     {
+      "tipo": "bajamar",
+      "momento": "2027-01-03T18:50",
+      "altura": -0.72
+     }
+    ],
+    "carrera_cm": 37
+   }
+  ],
+  "hechos_salir": "Notas por actividad entre las 9:00 y las 20:00 (0 no aconsejable, 1 regular, 2 bueno, 3 muy bueno), con viento medio y máximo, racha, dirección dominante, ola máxima (m), probabilidad máxima de lluvia (%) y lluvia (mm):\n2026-12-28: vela bueno; pesca a fondo regular (rachas fuertes, mar movida); curricán regular (rachas fuertes) · viento 11 km/h (máx 16), racha 31 km/h, del E, ola 0.7 m, lluvia 3 % (0.0 mm), 17 °C, agua 17.4 °C · actividad de peces 3/4 · mejores horas de pesca: 16:37-18:37 (mayor, con el alba o el ocaso), 11:17-12:17 (menor) · mareas: pleamar 06:08, bajamar 12:04, pleamar 18:21 (carrera 59 cm)\n2026-12-29: vela regular (poco viento); pesca a fondo bueno; curricán bueno · viento 6 km/h (máx 8), racha 17 km/h, del SE, ola 0.5 m, lluvia 0 % (0.0 mm), 16 °C, agua 17.3 °C · actividad de peces 3/4 · mejores horas de pesca: 11:44-12:44 (menor) · mareas: bajamar 00:21, pleamar 07:04, bajamar 12:42, pleamar 19:12 (carrera 57 cm)\n2026-12-30: vela regular (poco viento); pesca a fondo bueno; curricán muy bueno · viento 7 km/h (máx 11), racha 20 km/h, del S, ola 0.4 m, lluvia 10 % (0.0 mm), 17 °C, agua 17.2 °C · actividad de peces 2/4 · mejores horas de pesca: 12:10-13:10 (menor) · mareas: bajamar 01:15, pleamar 07:50, bajamar 13:42, pleamar 20:20 (carrera 48 cm)\n2026-12-31: vela regular (poco viento); pesca a fondo bueno; curricán bueno · viento 6 km/h (máx 9), racha 16 km/h, del NO, ola 0.5 m, lluvia 15 % (0.0 mm), 18 °C, agua 16.9 °C · actividad de peces 1/4 · mejores horas de pesca: 12:36-13:36 (menor) · mareas: bajamar 02:00, pleamar 08:50, bajamar 14:30, pleamar 21:20 (carrera 37 cm)\n2027-01-01: vela regular (poco viento); pesca a fondo bueno; curricán muy bueno · viento 6 km/h (máx 9), racha 19 km/h, del S, ola 0.4 m, lluvia 5 % (0.0 mm), 16 °C, agua 16.7 °C · actividad de peces 2/4 · mejores horas de pesca: 13:04-14:04 (menor) · mareas: bajamar 03:00, pleamar 10:00, bajamar 16:00, pleamar 22:42 (carrera 33 cm)\n2027-01-02: vela regular (probable lluvia); pesca a fondo regular (mar movida, probable lluvia); curricán regular (probable lluvia) · viento 8 km/h (máx 13), racha 25 km/h, del O, ola 0.7 m, lluvia 45 % (0.0 mm), 18 °C, agua 16.6 °C · actividad de peces 3/4 · mejores horas de pesca: 08:01-10:01 (mayor, con el alba o el ocaso), 13:35-14:35 (menor) · mareas: bajamar 04:30, pleamar 11:10, bajamar 17:30, pleamar 23:42 (carrera 34 cm)\n2027-01-03: vela regular (rachas fuertes, probable lluvia); pesca a fondo no aconsejable (rachas fuertes); curricán no aconsejable (rachas fuertes) · viento 18 km/h (máx 22), racha 41 km/h, del SO, ola 0.7 m, lluvia 55 % (0.3 mm), 18 °C, agua 16.4 °C · actividad de peces 2/4 · mejores horas de pesca: 08:49-10:49 (mayor), 14:10-15:10 (menor) · mareas: bajamar 05:10, pleamar 12:10, bajamar 18:50 (carrera 37 cm)",
+  "graficas": {
+   "semana": {
+    "es": "https://seawithjose.es/revista/graficas/2026-12-28-semana-es.png",
+    "en": "https://seawithjose.es/revista/graficas/2026-12-28-semana-en.png"
+   },
+   "plan": {
+    "es": "https://seawithjose.es/revista/graficas/2026-12-28-plan-es.png",
+    "en": "https://seawithjose.es/revista/graficas/2026-12-28-plan-en.png"
+   },
+   "pesca": {
+    "es": "https://seawithjose.es/revista/graficas/2026-12-28-pesca-es.png",
+    "en": "https://seawithjose.es/revista/graficas/2026-12-28-pesca-en.png"
+   }
+  },
+  "portada": {
+   "archivo": "09-marbella.jpg",
+   "lugar": "Marbella",
+   "autor": "TimOve",
+   "licencia": "CC BY 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Sunset_at_Marbella,_Spain_(28945890033).jpg",
+   "url": "https://seawithjose.es/revista/fotos/09-marbella.jpg"
+  }
+ },
+ "contenido": {
+  "es": {
+   "asunto": "El levante elevó el agua 1,3 °C en dos días",
+   "entradilla": "El agua subió contra lo habitual en diciembre; martes y miércoles son los días para salir.",
+   "editorial": "He visto el agua ganar 1,3 °C tras el levante, contra la bajada habitual de diciembre. Esta semana elegiría el martes para fondo y el miércoles para curricán.",
+   "tiempo_comentario": "Semana seca, con poniente dominante y una racha de 65 km/h el martes 22. La máxima fue 21,5 °C y la mínima 9,7 °C.",
+   "datos_titulo": "El levante elevó el agua 1,3 °C en dos días",
+   "datos_texto": "Del miércoles 23 al viernes 25, el agua subió 1,3 °C tras NE de 18 km/h y E de 19 km/h. Con levante moderado, normalmente suma 0,12 °C al día siguiente, según 241 días. El levante acumula agua cálida en la costa.",
+   "prevision_comentario": "El lunes 28 y martes 29 soplará levante, con 20 y 15 km/h. Después afloja; el sábado 2 y domingo 3 aumenta la probabilidad de lluvia.",
+   "pesca_comentario": "El martes 29, mar de 0,5 m y actividad 3/4, según teoría solunar, favorecen fondo de 11:44 a 12:44. El miércoles 30, curricán de 12:10 a 13:10, con ola de 0,4 m, es la otra opción. El domingo 3 no merece la pena: rachas de 41 km/h y 55 % de lluvia.",
+   "salir_comentario": "Para vela, el lunes 28 es el mejor día, con E de 11 km/h, aunque habrá rachas de 31 km/h. Me quedaría en puerto el domingo 3: SO, rachas de 41 km/h y 55 % de lluvia.",
+   "comentario_mar": "El agua media fue 15,9 °C; para bucear, usaría traje de invierno. El viernes 1 llega el cuarto menguante."
+  },
+  "en": {
+   "asunto": "Easterlies lifted the water 1.3 °C in two days",
+   "entradilla": "The water warmed against the usual December trend; Tuesday and Wednesday are the days to get out.",
+   "editorial": "I watched the water gain 1.3 °C after easterlies, against the usual December cooling. I would pick Tuesday for bottom fishing and Wednesday for trolling.",
+   "tiempo_comentario": "It was a dry week, with westerlies prevailing and a 65 km/h gust on Tuesday 22nd. The high reached 21.5 °C and the low was 9.7 °C.",
+   "datos_titulo": "Easterlies lifted the water 1.3 °C in two days",
+   "datos_texto": "From Wednesday 23rd to Friday 25th, water rose 1.3 °C after NE winds of 18 km/h and E winds of 19 km/h. Moderate easterlies usually add 0.12 °C the next day, based on 241 days. Easterlies pile warmer water along the coast.",
+   "prevision_comentario": "Easterlies will blow on Monday 28th and Tuesday 29th, at 20 and 15 km/h. Winds then ease, while rain chances rise on Saturday 2nd and Sunday 3rd.",
+   "pesca_comentario": "On Tuesday 29th, 0.5 m seas and 3/4 fish activity, under solunar theory, suit bottom fishing from 11:44 to 12:44. Wednesday 30th is the other choice for trolling, from 12:10 to 13:10, with 0.4 m waves. Sunday 3rd is not worth it: 41 km/h gusts and a 55% rain chance.",
+   "salir_comentario": "For sailing, Monday 28th is the best day, with E winds at 11 km/h, though gusts reach 31 km/h. I would stay in port on Sunday 3rd: SW winds, 41 km/h gusts and a 55% rain chance.",
+   "comentario_mar": "Average water temperature was 15.9 °C; I would use a winter wetsuit for diving. The last quarter moon arrives on Friday 1st."
+  }
+ },
+ "refs": {},
+ "historial": [
+  "v1 · 2026-12-28 08:13 UTC · borrador"
+ ]
+}
