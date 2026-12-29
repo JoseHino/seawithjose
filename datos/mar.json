@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-29T13:36:27Z",
+ "generado": "2026-12-29T21:14:57Z",
  "elaborado": {
   "playa": "2026-12-29T08:51:23",
-  "horas": "2026-12-29T13:01:10"
+  "horas": "2026-12-29T20:53:08"
  },
  "fuente": "Información elaborada por la Agencia Estatal de Meteorología (AEMET)",
  "dias": [
@@ -27,52 +27,32 @@
     {
      "de": 8,
      "a": 14,
-     "viento": 7,
-     "racha": 13,
-     "dir": "NE",
-     "lluvia": null,
-     "tormenta": null,
-     "niebla": 0,
-     "cielo": "nubes_altas",
      "fondo": false,
      "fuerza": null,
      "aviso": false,
      "mar": 2,
      "agua": 17,
-     "notas": {
-      "navegar": {
-       "n": 4,
-       "m": "poco_viento"
-      },
-      "bucear": {
-       "n": 5,
-       "m": "marejada"
-      },
-      "pescar": {
-       "n": 5,
-       "m": "marejada"
-      }
-     }
+     "notas": null
     },
     {
      "de": 14,
      "a": 20,
-     "viento": 5,
-     "racha": 12,
-     "dir": "SE",
+     "viento": 0,
+     "racha": null,
+     "dir": "C",
      "lluvia": null,
-     "tormenta": null,
+     "tormenta": 0,
      "niebla": 0,
-     "cielo": "poco_nuboso",
+     "cielo": null,
      "fondo": false,
-     "fuerza": 4,
+     "fuerza": null,
      "aviso": false,
      "mar": 1,
      "agua": 17,
      "notas": {
       "navegar": {
-       "n": 6,
-       "m": "poco_viento"
+       "n": 4,
+       "m": "sin_viento"
       },
       "bucear": {
        "n": 9,
@@ -107,60 +87,60 @@
     {
      "de": 8,
      "a": 14,
-     "viento": 9,
-     "racha": 29,
-     "dir": "N",
+     "viento": 11,
+     "racha": 30,
+     "dir": "NO",
      "lluvia": null,
      "tormenta": null,
      "niebla": 0,
      "cielo": "nubes_altas",
      "fondo": false,
-     "fuerza": 4,
+     "fuerza": 5,
      "aviso": false,
-     "mar": 1,
+     "mar": 2,
      "agua": 16,
      "notas": {
       "navegar": {
-       "n": 8,
-       "m": "poco_viento"
+       "n": 6,
+       "m": "marejada"
       },
       "bucear": {
-       "n": 9,
-       "m": "mar_tranquila"
+       "n": 5,
+       "m": "marejada"
       },
       "pescar": {
-       "n": 10,
-       "m": "mar_tranquila"
+       "n": 5,
+       "m": "marejada"
       }
      }
     },
     {
      "de": 14,
      "a": 20,
-     "viento": 20,
-     "racha": 36,
+     "viento": 22,
+     "racha": 43,
      "dir": "SO",
      "lluvia": null,
      "tormenta": null,
      "niebla": 0,
-     "cielo": "cubierto",
+     "cielo": "nubes_altas",
      "fondo": false,
-     "fuerza": null,
+     "fuerza": 5,
      "aviso": false,
-     "mar": 1,
+     "mar": 2,
      "agua": 16,
      "notas": {
       "navegar": {
-       "n": 10,
-       "m": "buen_viento"
+       "n": 7,
+       "m": "marejada"
       },
       "bucear": {
-       "n": 8,
-       "m": "viento"
+       "n": 3,
+       "m": "marejada"
       },
       "pescar": {
-       "n": 10,
-       "m": "mar_tranquila"
+       "n": 5,
+       "m": "marejada"
       }
      }
     }
@@ -187,13 +167,13 @@
     {
      "de": 8,
      "a": 14,
-     "viento": 10,
-     "racha": null,
-     "dir": "SO",
-     "lluvia": 0,
-     "tormenta": 0,
+     "viento": 8,
+     "racha": 17,
+     "dir": "N",
+     "lluvia": null,
+     "tormenta": null,
      "niebla": 0,
-     "cielo": "poco_nuboso",
+     "cielo": "despejado",
      "fondo": false,
      "fuerza": null,
      "aviso": false,
@@ -201,7 +181,7 @@
      "agua": 17,
      "notas": {
       "navegar": {
-       "n": 8,
+       "n": 6,
        "m": "poco_viento"
       },
       "bucear": {
@@ -217,13 +197,13 @@
     {
      "de": 14,
      "a": 20,
-     "viento": 10,
-     "racha": null,
-     "dir": "N",
-     "lluvia": 0,
-     "tormenta": 0,
+     "viento": 12,
+     "racha": 27,
+     "dir": "SE",
+     "lluvia": null,
+     "tormenta": null,
      "niebla": 0,
-     "cielo": "poco_nuboso",
+     "cielo": "despejado",
      "fondo": false,
      "fuerza": null,
      "aviso": false,
@@ -249,17 +229,17 @@
  ],
  "costera": {
   "zona": "Aguas costeras de Málaga",
-  "texto": "N y NE 2 a 4 amainando a W o SW 1 a 3 al final. Rizada.",
-  "elaborado": "2026-12-29T12:00:00",
-  "inicio": "2026-12-29T12:00:00",
-  "fin": "2026-12-30T12:00:00",
+  "texto": "Variable 2 a 3 arreciando a W 4 a 5. Rizada aumentando a marejada.",
+  "elaborado": "2026-12-29T20:00:00",
+  "inicio": "2026-12-29T20:00:00",
+  "fin": "2026-12-30T20:00:00",
   "fuerza": [
-   1,
-   4
+   2,
+   5
   ],
   "mar": [
    0,
-   0
+   2
   ],
   "fondo": false,
   "fondo_m": null,
